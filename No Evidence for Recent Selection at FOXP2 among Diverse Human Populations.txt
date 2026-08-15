@@ -1,0 +1,2197 @@
+
+
+======================================================================
+PÁGINA 1
+======================================================================
+
+Article
+No Evidence for Recent Selection at FOXP2 among
+Diverse Human Populations
+Graphical Abstract
+Highlights
+d No support for positive selection at FOXP2 in large genomic
+datasets
+d Sample composition and genomic scale signiﬁcantly affect
+selection scans
+d An intronic ROI within FOXP2 is expressed in human brain
+cells and cortical tissue
+d This ROI contains a large amount of constrained, human-
+speciﬁc polymorphisms
+Authors
+Elizabeth Grace Atkinson,
+Amanda Jane Audesse,
+Julia Adela Palacios, Dean Michael Bobo,
+Ashley Elizabeth Webb,
+Sohini Ramachandran,
+Brenna Mariah Henn
+Correspondence
+eatkinso@broadinstitute.org (E.G.A.),
+bmhenn@ucdavis.edu (B.M.H.)
+In Brief
+An in-depth examination of diverse sets
+of human genomes argues against a
+recent selective evolutionary sweep of
+FOXP2, a gene that was believed to be
+critical for speech evolution in early
+hominins.
+Atkinson et al., 2018, Cell 174, 1424–1435
+September 6, 2018 ª 2018 Elsevier Inc.
+https://doi.org/10.1016/j.cell.2018.06.048
+
+======================================================================
+PÁGINA 2
+======================================================================
+
+Article
+No Evidence for Recent Selection
+at FOXP2 among Diverse Human Populations
+Elizabeth Grace Atkinson,1,8,9,10,* Amanda Jane Audesse,2,3 Julia Adela Palacios,4,5 Dean Michael Bobo,1
+Ashley Elizabeth Webb,2,6 Sohini Ramachandran,4 and Brenna Mariah Henn1,7,*
+1Department of Ecology and Evolution, Stony Brook University, Stony Brook, NY, USA
+2Department of Molecular Biology, Cell Biology and Biochemistry, Brown University, Providence, RI 02912, USA
+3Neuroscience Graduate Program, Brown University, Providence, RI 02912, USA
+4Department of Ecology and Evolutionary Biology and Center for Computational Molecular Biology, Brown University, Providence,
+RI 02912, USA
+5Department of Statistics and Department of Biomedical Data Science, Stanford University, Stanford, CA 94305, USA
+6Carney Institute for Brain Science, Brown University, Providence, RI 02912, USA
+7Department of Anthropology and the Genome Center, University of California, Davis, Davis, CA 95616, USA
+8Present address: Analytical and Translational Genetics Unit, Massachusetts General Hospital, Boston, MA 02114, USA
+9Present address: Stanley Center for Psychiatric Research, Broad Institute of MIT and Harvard, Cambridge, MA 02142, USA
+10Lead Contact
+*Correspondence: eatkinso@broadinstitute.org (E.G.A.), bmhenn@ucdavis.edu (B.M.H.)
+https://doi.org/10.1016/j.cell.2018.06.048
+SUMMARY
+FOXP2, initially identiﬁed for its role in human
+speech, contains two nonsynonymous substitutions
+derived in the human lineage. Evidence for a recent
+selective sweep in Homo sapiens, however, is at
+odds with the presence of these substitutions in
+archaic hominins. Here, we comprehensively reana-
+lyze FOXP2 in hundreds of globally distributed
+genomes to test for recent selection. We do not
+ﬁnd evidence of recent positive or balancing selec-
+tion at FOXP2. Instead, the original signal appears
+to have been due to sample composition. Our tests
+do identify an intronic region that is enriched for
+highly conserved sites that are polymorphic among
+humans, compatible with a loss of function in hu-
+mans. This region is lowly expressed in relevant
+tissue types that were tested via RNA-seq in human
+prefrontal cortex and RT-PCR in immortalized human
+brain cells. Our results represent a substantial revi-
+sion to the adaptive history of FOXP2, a gene re-
+garded as vital to human evolution.
+INTRODUCTION
+Complex spoken language is a uniquely human characteristic,
+ubiquitous among all global populations. Language develop-
+ment was vital to human evolution, likely enabling improved
+social organization and more efﬁcient exchange of information
+and potentially facilitating symbolic thought and abstraction
+(Klein, 2000). Isolating the genetic basis for speech, therefore,
+would allow reconstruction of the evolution of these behaviors,
+including in which hominin species they arose. The Forkhead
+box protein P2 (FOXP2) gene encodes a transcription factor
+that is expressed at high levels in the brain during fetal develop-
+ment, as well as in the lung and in the gut (Lai et al., 2001; Shu
+et al., 2001). Stop-gain mutations in FOXP2 are associated
+with language dysfunction in individuals who are otherwise intel-
+lectually normal and follow an autosomal-dominant pattern of
+inheritance (Lai et al., 2003; MacDermot et al., 2005). FOXP2
+has been shown in vitro and in vivo to affect brain development
+and neural plasticity in humans and mice (Chiu et al., 2014; Enard
+et al., 2009; Reimers-Kipping et al., 2011; Spaniel et al., 2011),
+and its altered expression affects brain function in language-
+related cortical areas (Fujita-Jimbo and Momoi, 2014; Konopka
+et al., 2009; Pinel et al., 2012; Spiteri et al., 2007). Intriguingly,
+it also has been shown to affect language-like behaviors in other
+animals, including in birdsong and juvenile mouse vocalizations
+(Chabout et al., 2016; Haesler et al., 2004; Shu et al., 2005;
+Teramitsu et al., 2010), and in other primates (Staes et al.,
+2017). To date, FOXP2 is the only known autosomal-dominant
+language-related gene.
+Initially investigated as the ﬁrst gene implicated in speech
+and language (Fisher et al., 1998; Lai et al., 2000), Enard
+et al., (2002) found evidence for both accelerated evolution
+on the hominin lineage and a recent selective sweep in
+FOXP2. This led to speculation that FOXP2 played a key role
+in the development of modern language, unique to Homo
+sapiens. The target of this sweep appeared to be two derived,
+protein-coding missense substitutions in humans that are
+absent in all other primates. Population genetic summary
+statistics (i.e., Tajima’s D) calculated from intronic variation
+near the two derived amino acid substitutions indicated that
+the selective sweep occurred relatively recently, i.e., within
+the past 200,000 years. This model was later criticized, how-
+ever, when ancient hominin genomes (Neanderthals and
+Denisovans) were found to also carry the substitutions, which
+is incompatible with a recent selective sweep speciﬁc to
+Homo sapiens (Krause et al. [2007]; but see Coop et al.
+[2008]); Neanderthals, Denisovans, and humans diverged at
+least 600 kya (Kuhlwilm et al., 2016; Pru¨ fer et al., 2014;
+Racimo et al., 2015).
+1424
+Cell 174, 1424–1435, September 6, 2018 ª 2018 Elsevier Inc.
+
+======================================================================
+PÁGINA 3
+======================================================================
+
+Several alternative hypotheses have been proposed to recon-
+cile these ﬁndings. The haplotype carrying the two derived amino
+acids could have been present as standing variation in the com-
+mon ancestor of humans and other ancient hominins and
+then positively selected in humans after species divergence
+500 kya. However, for this to be the case, the haplotype would
+have had to be at high frequency in the ancestral population,
+which would dramatically reduce the ability to detect a recent
+selective signal in modern genomes (Przeworski et al., 2005).
+Krause et al. (2007) instead suggested a very old sweep targeted
+these two amino acids beginning before the split of humans and
+Neanderthals 300–400 kya, with the alleles reaching ﬁxation
+260 kya. However, as Coop et al. (2008) point out, the observed
+pattern of an excess of high-frequency derived alleles in the
+intron preceding the exonic substitutions is indicative of a recent
+ﬁxation of the linked allele, as low-frequency variation is quickly
+lost from populations. The ancestral alleles would have had to
+remain segregating at low frequency for over 300,000 years of
+human and Neanderthal history, which is unlikely. Gene conver-
+sion has been demonstrated to be insufﬁcient for explaining how
+these
+two
+substitutions
+could
+be
+in
+Neanderthals
+(Ptak
+et al., 2009).
+Despite extensive discussion over the past 15 years, the initial
+hypothesis of a recent selective sweep at exon 7 of FOXP2 has
+not been systematically reevaluated. This is especially concern-
+ing given that the model was based on a limited Sanger
+sequencing dataset of only three introns and a small sample of
+humans (n = 20) (Enard et al., 2002). It has been suggested
+that alternative targets could be responsible for the sweep apart
+from these two substitutions (Maricic et al., 2013; Ptak et al.,
+2009). By comparing Neanderthal and Denisovan sequences
+to a panel of 50 modern humans, Maricic et al. (2013) identify a
+nearly ﬁxed, derived polymorphism (rs114972925) in intron 9
+that affects the binding of an upstream transcription factor,
+POU3F2, in HeLa cells. The derived version of this variant was
+found to be less efﬁcient at binding POU3F2 compared to the
+ancestral version, in addition to binding a different proportion
+of POU3F2 dimers versus monomers, which they argue is sug-
+gestive of an effect on subsequent FOXP2 expression (Maricic
+et al., 2013). We are not aware of any additional investigations
+of the selective history of this or other areas of FOXP2 since
+the initial work or examination of this region in human brain cells,
+which is the tissue type most relevant to FOXP20s presumed
+primary function.
+Major advances in genome sequencing technology and efforts
+to ascertain variation in global populations now provide the full
+sequence of FOXP2 and its downstream target genes in thou-
+sands of individuals. Here, we reanalyze the evolution of
+FOXP2 in diverse human genomes and reconcile contradictory
+previous FOXP2 research using a combination of computational
+population genomic analysis and functional experiments. We
+test the FOXP2 locus for signatures of recent selection, investi-
+gating the haplotype structure and site frequency spectrum of
+the region, and use Sanger sequencing to validate the key poly-
+morphisms observed in error-prone next-generation sequencing
+data. We also follow-up an intronic area, identiﬁed in Maricic
+et al. (2013) and detected as an outlier in our genome-wide scans
+of sequence conservation, by analyzing RNA sequencing (RNA-
+seq) data from fresh human prefrontal cortex samples and con-
+ducting RT-PCR in an immortalized human brain cell line, an
+appropriate cell type for such analysis. Our results substantially
+alter and advance the understanding of the processes that have
+shaped genetic variation in the famous FOXP2 gene across
+diverse human groups.
+RESULTS
+No Evidence for Recent Positive Selection on FOXP2
+To test for indications of a recent selective sweep at the FOXP2
+locus, we replicated the original analysis run by Enard et al.
+(2002) that led to this hypothesis using a large, modern dataset.
+Speciﬁcally, we calculated Tajima’s D using two datasets: 53
+high-coverage
+genomes
+from
+global
+human
+populations
+sequenced as part of the Human Genome Diversity Panel
+(HGDP) (Henn et al., 2016) and populations from the 1000
+Genomes phase 1 dataset (1000G) (1000 Genomes Project
+Consortium et al., 2012) to test for signals of selection in
+FOXP2. These datasets have a substantially higher sample size
+compared to the earlier FOXP2 studies, include a more diverse
+panel of individuals, and provide information across the entire
+FOXP2 gene region and rest of the genome rather than only
+the three introns preceding exon 7. To detect deviations from
+expected values in each population, we constructed a null distri-
+bution for the D statistic in each data subset by calculating D on
+contiguous nonoverlapping windows of the same genetic
+length as FOXP2 throughout the autosomes. This provides the
+expected range of the D values in the genome as determined
+primarily by neutral population histories (STAR Methods).
+Calculation of D in the entire pooled HGDP genomes dataset
+(composed of 75% non-African individuals in a ratio approxi-
+mately matching the African/Eurasian proportion in the original
+Enard et al. [2002]) replicates a signiﬁcant D value of 1.305 (Fig-
+ure 1A, purple; Table 1). This places FOXP2 in the 5% lower tail of
+the empirical distribution, which is generally interpreted as an
+indication of positive selection (Yu et al., 2009). However,
+testing D in the African individuals in this dataset separately
+from those whose ancestors underwent the Out-of-Africa
+(OoA) expansion erases such a signal (African D = 0.573;
+OoA D = 0.659) (Figure 1A, red, blue). The D values for African
+and OoA individuals against their own background calibrations
+remain nonsigniﬁcant (Figure 1A; Table 1). This pattern is
+mirrored when conducting the same test in another dataset,
+i.e., the 1000 Genomes Phase 1 (Figure 1B).
+The results presented in Figure 1 were conducted with a
+similar analysis design to Enard et al. (2002) for the sake of a
+direct comparison to the analyses that generated the hypothesis
+of recent positive selection on FOXP2. These results remain
+robust when comparing FOXP2 to genes with similar exonic
+content and thus that are arguably under similar levels of evolu-
+tionary constraint (Figures S1A–S1F; STAR Methods). Examining
+DNA sequence constraint directly using gene-level genomic
+evolutionary rate proﬁling (GERP) scores, FOXP2 is not signiﬁ-
+cantly different from the average autosomal GERP score for all
+canonical transcripts (Figure S1G). This eliminates concern that
+the genomic makeup or overall level of DNA sequence constraint
+on FOXP2 is skewing our Tajima’s D results.
+Cell 174, 1424–1435, September 6, 2018
+1425
+
+======================================================================
+PÁGINA 4
+======================================================================
+
+We additionally tested for selection using Fay and Wu’s H, as
+this statistic may better control for demographic processes and
+was also calculated in Enard et al. (2002). Rather than comparing
+to Watterson’s theta, qw, H is the difference in the estimates of
+q based on heterozygosity of ancestral variants relative to the
+weighted homozygosity of derived variants. This approach tests
+for an excess of derived variants at high frequency, which is then
+interpreted to result from hitchhiking with a linked adaptive
+variant. We calculated H on the entire FOXP2 gene region in
+the HGDP genomes using the same population subsets used
+in Tajima’s D. Values mirrored the D results qualitatively, though
+none reached a = 0.05 signiﬁcance (STAR Methods).
+In sum, our results do not support recent positive selection at
+FOXP2. We demonstrate that the original ﬁnding suggesting ev-
+idence for a recent selective sweep instead appears to have been
+a result of sample ancestry composition, namely the inclusion of
+predominantly but not entirely individuals of Eurasian descent.
+Inconclusive Evidence for Ancient Selection at FOXP2
+Ancient selection could also explain the presence of the two
+derived substitutions in exon 7 identiﬁed by Enard et al. (2002).
+To test for the possibility of ancient selection (>200 kya) on
+FOXP2, we conducted a McDonald-Kreitman (MK) test on
+FOXP2’s coding sequence by comparing the variation within
+the HGDP genomes to a population of 10 chimpanzees from
+the PanMap collection (Auton et al., 2012). We obtained a
+nonsigniﬁcant McDonald-Kreitman value of 1.0625 (p = 0.68).
+A negative test result is generally interpreted to suggest positive
+selection, though the test did not reach signiﬁcance in this case.
+Figure 1. FOXP2 Gene Region Estimates of
+Tajima’s D Vary by Population Subset and
+Window Size
+(A–F) In all panels, purple represents the entire
+pooled dataset; red represents only African in-
+dividuals; and blue represents only OoA individuals.
+HGDP results are in the left column; 1000G results
+are on the right. Colored histograms show the
+background D values calculated from FOXP2-sized
+genic regions of the autosomes in representative
+population subsets of the data. Vertical lines are the
+D value for FOXP2 in that subpopulation (A and B).
+‘‘Gene crawl’’ of D values across the FOXP2 region
+calculated in contiguous nonoverlapping windows
+in the HGDP and 1000G datasets in window size of
+1,500 bp (C and D) and 6 kb (E and F). Below the
+plots is a schematic of the genes spanning this
+chromosomal area. The ROI is shown in lavender in
+the gene crawl plots and gene schematic. The three
+intron regions examined in Enard et al., (2002) are
+highlighted on gene crawl plots in yellow.
+See also Figure S1.
+No Evidence for Balancing Selection
+at FOXP2
+We ran a coalescent-based test to assess
+whether balancing selection was operating
+on the FOXP2 region rather than a selec-
+tive sweep. A chromosomal region under
+balancing selection has a deeper geneal-
+ogy than expected under neutrality, with older time to the most
+recent common ancestor (TMRCA) because different haplotypes
+are maintained for long periods of time (Kaplan et al., 1988). We
+ran ARGweaver to estimate the TMRCA of FOXP2 compared to
+the background TMRCA values in an effort to assess whether
+FOXP2 had a signiﬁcantly deeper coalescence time, which
+would be indicative of balancing selection. We did not ﬁnd any
+signiﬁcantly elevated TMRCA across FOXP2 in these seven
+samples compared to the 10 Mb of comparison sequence (Fig-
+ure S2; STAR Methods). Therefore, we do not ﬁnd evidence of
+balancing selection affecting the FOXP2 locus, either.
+Window Size and Population Composition Dramatically
+Affect Summary Statistics
+We report that the value of D shifts dramatically depending on
+the population composition. Next, we investigated the effect of
+window size on summary statistics. We conducted a ‘‘gene
+crawl’’ along the length of the FOXP2 gene to examine the distri-
+bution of D values for windows of various sizes across FOXP2
+(STAR Methods). In both 1.5- and 6-kb windows, D substantially
+varied even within quite proximal regions (Figures 1C–1F). This
+demonstrates that the scale of the area selected for calculation
+has a dramatic effect on D, rendering uncalibrated interpretation
+of the value obtained from any given region challenging.
+An Intronic Area in FOXP2 Is Enriched for Constrained,
+Human-Speciﬁc Polymorphisms
+To avoid these complications of window-base metrics, we next
+scanned genome-wide using a site-based metric of evolutionary
+1426
+Cell 174, 1424–1435, September 6, 2018
+
+======================================================================
+PÁGINA 5
+======================================================================
+
+conservation, the GERP score. We identiﬁed an intronic region of
+interest (ROI) in FOXP2 of 2,251 bp that contains several com-
+mon SNPs with GERP scores > 3. Sites with GERP scores
+greater than 3 are generally considered to be evolutionarily
+conserved. The ROI lies between exons 8 and 9 of the primary
+FOXP2 transcript (isoform 1, NM_014491); we deﬁne the ROI
+by the bordering SNPs at hg19 positions chromosome 7
+(chr7):114288164 and chr7:114290415. In all cases, save for
+rs115978361, the SNPs in the ROI are uniquely derived in hu-
+mans as compared to other primates and archaic hominins,
+and are present in more than one individual in the 1000G and
+HGDP data (Table 2). No SNPs are present in the ROI in a sample
+of 10 chimpanzees (Auton et al., 2012) and no ﬁxed substitutions
+are present compared to three archaic hominins (Meyer et al.,
+2012; Pru¨ fer et al., 2014, 2017) across the entire 2,251 bp region.
+There is one fully derived site in our human samples that is
+heterozygous in the Altai Neanderthal (chr7:114288583) and
+nine ﬁxed differences compared to the PanMap chimps (Table
+S1). Interestingly, this region includes rs114972925, the SNP
+identiﬁed in Maricic et al. (2013).
+As there are relatively high false negative and false positive
+error rates in next-generation sequencing data (Bobo et al.,
+2016), we validated SNPs in the ROI with Sanger sequencing.
+Speciﬁcally, we Sanger sequenced a 2,749 bp region including
+the ROI with seven primers spanning both directions from DNA
+extracted from 40 HGPD-CEPH individuals (Cann et al., 2002)
+and seven South African sKhomani San individuals (Uren
+et al., 2016) (STAR Methods). Three additional SNPs were
+detected in the KhoeSan at high frequency that were not found
+in the HGDP NGS data, one of which (rs577428580) had an
+exceptional GERP score (4.89).
+Of the eight SNPs we identify with a GERP score > 3, none is
+fully ﬁxed among human populations. rs114972925 was high-
+lighted in Maricic et al. (2013) as an altered transcription factor
+binding site (TFBS) and a potential target for a selective sweep.
+However, we ﬁnd that the ancestral allele segregates at 43%,
+17%, and 7% frequency in the sKhomani San, Namibian San,
+and Kenyan Luhya, respectively. This pattern of variation is
+inconsistent with a selective sweep in the human ancestral pop-
+ulation, and likely reﬂects the general pattern of declining south
+to north effective population size within Africans (Henn et al.,
+2011). We do not observe any homozygotes for rs114972925
+in the 1000G, although given the low frequency of the SNPs,
+the lack of homozygotes does not signiﬁcantly depart from
+Hardy-Weinberg expectations. The KhoeSan contain other
+common SNPs with remarkably high GERP scores, includin:
+rs191654848, rs560859215, and rs577428580, which vary from
+GERPs of 4 to 6 (Table 2). GERP SNPs > 4 generally have a
+large demonstrable biological effect and are subject to purifying
+selection (Henn et al., 2016). In summary, the constrained, hu-
+man-speciﬁc sites are common and include a site previously
+suggested to affect FOXP2 function.
+To assess whether detecting so many extremely high-scoring
+GERP SNPs in a region of this size was exceptional, we calcu-
+lated the average GERP score for SNPs located in contiguous,
+partially overlapping windows with same base pair width as the
+ROI throughout the genic regions of the autosomes (STAR
+Methods). After removing singletons to minimize bias resulting
+from sequencing error, the average GERP score for SNPs in
+the ROI is 4.677 in the HGDP dataset and 4.828 in 1000G,
+both highly signiﬁcant compared to the background distribution
+averages of 0.070 and 0.474 (p < 0.001) (Figures 2A and 2B).
+The extreme values for the GERP and PhyloP conservation
+scores are visualized in Figure 2C. To assess how unusual it is
+to ﬁnd a region of this size with multiple tightly constrained
+SNPs, we conducted a similar scan tallying the counts of high-
+GERP scoring SNPs (GERP > 3), again requiring allele count to
+be greater than 1 to reduce inﬂation by sequencing error. We
+ﬁnd that the number of observed constrained SNPs in the ROI
+is statistically signiﬁcantly larger than the genic background for
+windows of the same size. The ROI is thus also an outlier consid-
+ering the frequency of conserved SNPs in the window (Figures
+S1H and S1I). We underscore that the ROI remains a statistical
+outlier when we partition the data in multiple ways (Figures 2,
+S1H, and S1I). It is thus unlikely to randomly detect this many
+polymorphisms (seven in HGDP; six in 1000G) clustered together
+at such a highly conserved locus (Table 2).
+Haplotype Networks Do Not Bear Signatures of a Recent
+Selective Sweep
+To examine the distribution of genetic variation in the FOXP2
+area from a haplotype perspective, we created median-joining
+haplotype networks for the ROI for the 1000G dataset and
+Sanger sequencing data, as well as for the entire FOXP2 region
+in the HGDP genomes (Figures 3A, 3B, and S3A). In the 1000G
+network, most haplotypes from Europeans, Asians, and Ameri-
+cans cluster as a closely related set. The European and American
+haplotypes tend to cluster more closely relative to Asian and
+African haplotypes. There are also a number of divergent
+Yoruba, Luhya and African-American haplotypes distinct from
+the main global cluster. Given that 1000G is impoverished for
+African diversity, we also examined a global HGDP dataset
+supplemented with additional Sanger sequencing of southern
+African KhoeSan. Representatives from all populations are pre-
+sent in the central frequent haplotype, but we also observe
+numerous divergent haplotypes in the KhoeSan, Mbuti, and
+Table 1. Values for Tajima’s D in the Partitioned HGDP and 1000G
+Genomes Datasets
+D Value
+HGDP Genomes
+1000G Genomes
+Autosomal average: Pooled
+0.760
+1.223
+Autosomal average: Africans
+0.425
+0.502
+Autosomal average: OoA
+0.164
+1.193
+FOXP2: Pooled
+1.305*
+1.819*
+FOXP2: Africans
+0.573
+1.110
+FOXP2: OoA
+0.657
+1.450
+Enard region: Pooled
+1.858
+2.152
+Enard region: Africans
+1.229
+1.180
+Enard region: OoA
+1.279
+2.215*
+The autosomal average was calculated from genic windows of the same
+base-pair width as FOXP2 that contain at least ﬁve SNPs. ‘‘Enard region’’
+values are from tests on FOXP2 introns 4, 5, and 6, the area examined in
+Enard et al. (2002). Statistics in the 5% tails of the genome-wide empirical
+distributions are indicated with an asterisk.
+Cell 174, 1424–1435, September 6, 2018
+1427
+
+======================================================================
+PÁGINA 6
+======================================================================
+
+Mozabites (i.e., Africans) and the Pathan from Pakistan. Gener-
+ally, a complete selective sweep is expected to result in one
+primary haplotype and a ‘‘star’’ shape. Our haplotype networks
+do not bear signatures of a classical sweep in the ancestors of
+all humans.
+The Intronic ROI Is Expressed in Human Brain Cells and
+Resembles an Enhancer Element
+To directly investigate a potential function of the ROI, we exam-
+ined this region for evidence of expression in relevant cell types,
+beginning with human brain cells in culture. Using U87-MG
+immortalized brain cells, which are a human glioma cell line,
+we isolated total RNA and performed RT-PCR using primers
+targeting the ROI. We detected expression of this region using
+a primer set speciﬁc to the ROI (Figures 4A and 4B). We
+conﬁrmed the identity of the ampliﬁed cDNA as identical the
+ROI using Sanger sequencing and BLAT analysis (Figure 4C)
+(Kent, 2002; Kent et al., 2002).
+To determine whether the ROI was a FOXP2 exon that is
+spliced to the adjacent exons 8 and 9, we designed primer pairs
+to detect this splicing event (exon 8/ROI and ROI/exon 9). Inter-
+estingly, although we could detect spliced FOXP2 using control
+primers, we did not observe ampliﬁcation using either exon/ROI
+primer set (Figure 4D). Thus, it is unlikely that the ROI functions
+as a novel FOXP2 exon spliced to adjacent exons, at least in
+this cell type. Notably, ampliﬁcation of the intronic region ﬂanking
+the ROI, as well as intron-exon junctions, also could be detected
+by RT-PCR (Figure S4). Thus, it possible that either unspliced
+FOXP2 is detected in this assay, or the ROI is expressed as a
+transcript independent of FOXP2, such as an enhancer RNA or
+other noncoding RNA.
+To complement our in vitro work on immortalized human brain
+cells with in vivo data from relevant areas of human brains, we
+performed transcript-agnostic mapping of raw data from an
+RNA-seq dataset from fresh human dorsolateral prefrontal cere-
+bral cortex tissue (Scheckel et al., 2016) (STAR Methods). We
+observed that some sequencing reads consistently mapped to
+the ROI (Figures 4A and S5A), indicating at least a low level of
+expression of this region in human prefrontal cortex. Importantly,
+while paired-end reads mapping to coding exons of FOXP2 had
+mate pairs in other exons, none of the reads in the ROI had mates
+in FOXP2 exons. Thus, consistent with our RT-PCR ﬁndings, it is
+unlikely that the ROI encodes a novel exon of FOXP2, though the
+depth of coverage was too shallow for reliable de novo isoform
+assembly or quantiﬁcation.
+To further investigate whether there is any evidence for a role
+of the ROI as an alternative exon, we conducted two in silico
+tests. First, we computationally predicted the functional effect
+of SNPs in the ROI to see whether any would be predicted to
+affect splicing (Cingolani et al., 2012). We did not ﬁnd any
+SNPs predicted to affecting splicing in the ROI in either the full
+1000G or the HGDP genomes datasets. Second, we scanned
+for open reading frames across the ROI to assess whether a
+potentially functional protein could be generated from this re-
+gion. We found that translation of the ROI using any reading
+frame would only produce very short peptides due to the pres-
+ence of multiple stop codons (Figure S5B). Therefore, both of
+these computational analyses do not support a hypothesis of
+the ROI being a novel exon.
+We also explored the possibility that the ROI functions as an
+enhancer regulatory region. Enhancers are DNA elements that
+function at a distance, and can be located upstream or down-
+stream of genes, or within introns. These regions are bound by
+speciﬁc transcription factors, are marked by covalent histone
+and DNA modiﬁcations, and can be expressed at low levels.
+We asked whether the ROI met these three criteria using publicly
+available data (Figure S6). First, we found that this region has
+been previously identiﬁed as a chromatin regulatory region in
+ORegAnno, a literature-curated database identifying potential
+regulatory regions; displays DNase accessibility; and can be
+methylated (Grifﬁth et al., 2008; Montgomery et al., 2006). Sec-
+ond, we observed that the ROI contains consensus binding sites
+for a number of transcription factors, including three binding site
+for POU3F2 (also known as BRN2), which has been previously
+suggested to regulate FOXP2 (Maricic et al., 2013). Third and
+ﬁnally, we interrogated the Sestan Lab Human Brain Atlas, which
+includes microarray expression data from 13 different brain re-
+gions in the human (Kang et al., 2011). Interestingly, we found
+Table 2. High GERP SNPs and Their Derived Allele Frequencies in the 1000 Genomes and HGDP Genomes Datasets
+POS
+ID
+DER
+ANC
+Nean A
+Nean V
+Deni
+GERP
+N San (%)
+K San (%)
+Mbuti (%)
+LWK (%)
+OoA (%)
+CEU (%)
+114288164
+rs115978361
+C
+T
+C
+C
+C
+4.48
+92
+na
+100
+93
+92
+100
+114289621
+rs191654848
+A
+G
+G
+G
+G
+3.98
+8
+42
+0
+2
+0
+0
+114289641
+rs114972925
+T
+A
+A
+A
+A
+5.87
+83
+57
+100
+92
+100
+100
+114289880
+rs560859215
+T
+G
+G
+G
+G
+6.08
+17
+0
+0
+0
+0
+0
+114289918
+rs116557180
+G
+A
+A
+A
+A
+5.78
+0
+0
+0
+3
+0
+0
+114289934
+rs577428580
+T
+C
+C
+C
+C
+4.89
+8
+42
+0
+0
+0
+0
+114290213
+rs7795372
+A
+T
+T
+T
+T
+3.32
+50
+64
+86
+74
+95
+96
+114290415
+rs7782412
+C
+T
+T
+T
+T
+4.33
+25
+14
+7
+30
+9
+44
+The ancestral and derived states of all alleles is presented alongside the versions found in three archaic hominins: the Altai and Vindija Cave
+Neanderthals (‘‘Nean A’’ and ‘‘Nean V’’) and the Denisovan (‘‘Deni’’). The Namibian KhoeSan (‘‘N San’’) and Mbuti are African HGDP populations;
+‘‘OoA’’ are HGDP non-African populations; CEU (European) and LWK (African) are from the 1000G; and ‘‘K San’’ are sKhomani San individuals
+representing an additional population from South Africa. HGDP and sKhomani San allele frequencies have been corrected based on site validation
+with Sanger sequencing. na, not applicable.
+See also Table S1.
+1428
+Cell 174, 1424–1435, September 6, 2018
+
+======================================================================
+PÁGINA 7
+======================================================================
+
+that expression of the ROI could be detected in the Brain Atlas,
+with the strongest enrichment in striatum, thalamus, and cere-
+bellum. This expression pattern is consistent with previously
+published analysis of FOXP2 expression in humans (Lai et al.,
+2003). Altogether, these data are consistent with the ROI histor-
+ically functioning as a putative enhancer to regulate the expres-
+sion of FOXP2.
+DISCUSSION
+No Evidence for a Selective Sweep at FOXP2 in the Time
+Frame Relevant for Language Evolution
+Our primary goal in this study was to critically assess evidence
+for a selective sweep targeting FOXP2 exon 7 in current, larger
+datasets and to account for the effect of recent human demo-
+graphic history on patterns of variation in this region. Consid-
+ering two large next-generation genome datasets, we do
+not ﬁnd evidence for a selective sweep in or near FOXP2’s
+exon 7. However, when we curate our datasets such that they
+consist of individuals with the same ancestry composition as
+originally tested in Enard et al. (2002) (predominantly individuals
+whose ancestors underwent the OoA expansion), we replicate a
+signiﬁcant negative value for Tajima’s D in both the HGDP and
+1000 genomes datasets (FOXP2’s D is in the lower 5% tail of
+the empirical genic null distribution of each pooled dataset).
+Notably, testing for D in the African individuals separately
+from those who underwent the out-of-Africa (OoA) expansion
+erases such a signal (Figures 1A and 1B; Table 1) when
+compared to background distributions of D representing the
+values expected for these datasets as inﬂuenced only by pop-
+ulation history.
+It has been demonstrated that unbalanced sample sizes within
+structured populations will result in a negative D (Wakeley, 2008).
+This is due to inﬂation in x1 and xn-1, the singleton classes in the
+unfolded site frequency spectrum, in the Tajima’s D equation:
+D = p  S=a1=
+ﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃﬃ
+d
+Var½p  S=a1
+q
+, the numerator of which deter-
+mines the sign of D where p is the average number of pairwise
+differences between samples in the dataset, S is the number of
+segregating sites, a1 = Pn1
+i = 1 1=i, and n is the sample size. The
+numerator can be expanded to Pn1
+i = 1 ð2iðn  iÞ=nðn  1Þ 
+1=Pn1
+j = 1 1=jÞxi, where xi is the number of polymorphic sites that
+have i copies of the mutant base. Including mostly individuals
+whose ancestors underwent the OoA migration—a severe
+bottleneck (Henn et al., 2012, 2016)—led to individuals who
+are genetically similar to one another (less pairwise difference
+between sites, decreased p). After the bottleneck, the popula-
+tions expanded, and each subsequent new mutation resulted
+in a new segregating site. We therefore expect to ﬁnd a negative
+value for D in most genes, simply because of the OoA demo-
+graphic event. Indeed, the average values for the background
+distributions in all subsets of the data are below 0 (Figures 1A
+and 1B; Table 1). Including a small number of African individuals
+in the analysis introduces many new segregating sites (further
+inﬂating S) because of African individuals’ high level of genetic
+diversity not found in OoA groups. However, the addition of
+African samples does not drastically affect p, as the average
+pairwise difference is less affected by including only a few
+such individuals. D will thus become more negative due solely
+to the pooled sample composition and the nature of these
+populations’ demographic histories rather than supporting an
+argument relevant to natural selection acting on the DNA
+sequence in this area.
+Table 1 compares the FOXP2 D values we obtained to their
+respective
+genomic
+background
+distributions.
+First,
+as
+described above, there is a negative average D for all subsets
+of the data, highlighting the importance of controlling for the
+genome-wide expectation in each particular dataset rather
+than simply using the historical D threshold of zero. Second,
+accounting for gross population substructure (i.e., whether an
+individual’s ancestors underwent the OoA migration and
+expansion) dramatically changes the empirical expectation for
+D. And third, when African and non-African populations are
+analyzed separately, the signiﬁcantly negative D signal on the
+FOXP2 gene area is lost. Therefore, our reanalysis does not
+Scale
+chr7:
+UCSC Genes
+5 kb
+hg19
+114,285,000
+114,290,000
+114,295,000
+UCSC Genes (RefSeq, GenBank, CCDS, Rfam, tRNAs & Comparative Genomics)
+GERP Scores for Mammalian Alignments
+100 vertebrates Basewise Conservation by PhyloP
+GERP
+6.17 _
+-12.3 _
+0 -
+100 Vert. Cons
+4.88 _
+-4.5 
+0 -
+A
+B
+C
+FOXP2 ROI
+Figure 2. The ROI Is a GERP Outlier
+(A and B) The average GERP score for SNPs in the
+ROI in FOXP2 (red line) is a signiﬁcant outlier
+compared to other autosomal genic areas in both
+the HGDP (A) and the 1000G (B) genomes data-
+sets. Average GERP scores were calculated for all
+nonsingleton SNPs located in windows of the
+same size as the ROI (2,251 bp) sliding every
+100 bp across the genic regions of the autosomes.
+Singletons were excluded to avoid bias due to a
+sequencing error. The gray lines indicate 2 SD.
+(C) UCSC genome browser image showing the
+primary transcript of FOXP2 (top track) and
+sequence conservation. The ROI is indicated by
+the red bar. The GERP conservation score for
+mammalian alignments is shown in black, whereas
+the PhyloP conservation score for vertebrates is
+plotted in navy.
+See also Figure S1.
+Cell 174, 1424–1435, September 6, 2018
+1429
+
+======================================================================
+PÁGINA 8
+======================================================================
+
+support a recent sweep in FOXP2 and, instead, suggests that
+the prior ﬁndings could have been an unintended consequence
+of the sampling strategy, speciﬁcally the lower number of indi-
+viduals of African descent in the analysis, and the pooling
+together of individuals with different ancestral demographic
+histories.
+Insufﬁciently Calibrated Selection Scans Can Have
+Misleading Results
+The complications in interpreting window-based screens of nat-
+ural selection like Tajima’s D are further highlighted by calcula-
+tions run on the same genomic region at different scales (Figures
+1C–1F). The size of the window employed for analysis has a
+major effect on D, and the correct window size is often not
+obvious. FOXP2 is a large gene (over 600 kb including the 50
+UTR), which makes analysis of the gene as one unit challenging
+to interpret. Different portions of the gene could be undergoing
+different selective processes, so treating them as one functional
+unit would modify the site frequency spectrum in ways that
+would be impossible to predict without prior knowledge. This
+raises an additional concern for the hypothesis of a sweep at
+exon 7, namely, the treatment in the earlier analysis of noncon-
+tiguous areas of the gene as one unit (combining the three
+introns preceding exon 7). These three introns might be
+selectively distinct from one another, resulting in unpredictable
+D results when combined, as we note in Table 1. Though it
+has been argued that there is strong LD across FOXP2 (Ptak
+et al., 2009), there are several recombination peaks within the
+gene in the combined HapMap recombination map and African
+American recombination maps (Hinch et al., 2011; International
+HapMap Consortium, 2005) (Figure S3B). Our work serves as a
+cautionary tale for careful data treatment in the context selection
+summary statistics.
+Figure
+3. Haplotype
+Networks
+Are
+Not
+Reﬂective of a Recent Selective Sweep at
+the Locus
+(A and B) Median-joining haplotype networks for
+the intron 9 buffered ROI in (A) the 1000G dataset
+and (B) our Sanger sequencing dataset including
+40 HGDP individuals and 7 additional sKhomani
+San. Edge lengths are proportionate to mutations;
+node sizes are proportionate to the number of
+haplotypes. Nodes are colored by the population of
+the individual, with African individuals represented
+in shades of red (red, pink). Other colors represent
+OoA and admixed populations.
+See also Figures S2 and S3.
+Haplotype Networks, Too, Are Not
+Reﬂective of a Recent Selective
+Sweep at the Locus
+We additionally used other approaches
+to comprehensively check for putative
+selection at the FOXP2 locus. First, we
+visualized the haplotypic diversity across
+FOXP2 with haplotype networks from
+newly
+generated
+Sanger
+sequencing
+data (consisting of 40 global human
+HGDP individuals and seven additional sKhomani San individ-
+uals) and nonadmixed 1000G African and OoA populations (Fig-
+ures 3 and S3A; STAR Methods). These networks indicate
+several major haplogroups for FOXP2 segregating across popu-
+lations, including at least one exclusively maintained within
+Africa. Generally, a complete selective sweep is expected to
+result in one primary haplotype representing linkage between
+the selected allele and hitchhiking mutations nearby, resulting
+in a star-like shape after the introduction of new mutations.
+Therefore, our haplotype networks do not reﬂect a classical
+sweep in the ancestors of all humans. Instead, the presence of
+one primary node for OoA individuals likely reﬂects the major
+OoA event which carried a subset of the genetic variation within
+Africa to the rest of the world. A haplotype network for the entire
+FOXP2 gene region in the HGDP genomes (Figure S3A)
+possessed long internal branches, which are sometimes inter-
+preted as indications of balancing selection; however, explicitly
+testing for balancing selection using ancestral recombination
+graphs did not provide evidence for this type of selection, either
+(Figure S2).
+An Intronic Area in FOXP2 Is Enriched for Common,
+Tightly Constrained, and Human-Speciﬁc SNPs
+To investigate FOXP2 from another angle, we next looked at a
+site-based metric of DNA sequence evolution: the GERP score
+(Cooper et al., 2005). GERP scores estimate site-wise DNA
+sequence conservation across multiple species alignments
+and reﬂect the level of evolutionary constraint on a DNA element
+as determined by the number of rejected substitutions; i.e., mu-
+tations removed by purifying selection. Regions with high
+GERP scores, i.e., conserved, are therefore interpreted to be
+functionally important. We found that a region in intron 9 harbors
+a signiﬁcant number of extreme GERP SNPs compared to the
+1430
+Cell 174, 1424–1435, September 6, 2018
+
+======================================================================
+PÁGINA 9
+======================================================================
+
+remainder of the genome (Figure 2). The high-GERP SNPs seen
+in the ROI are at common frequencies in at least one human pop-
+ulation surveyed in our datasets and, in all cases but one, are
+uniquely derived in humans as compared to other primates
+and archaic hominins (Table 2). No SNPs are present across
+the entire ROI in the 10 PanMap chimps and only 1 heterozygous
+site is present in three other archaic hominin genomes (the Alai
+and Vindija Cave Neanderthals and the Denisovan) (Table S1).
+Sanger sequencing the ROI further elucidated three additional
+SNPs that previously have not been called in NGS data for the
+1000G or HGDP datasets. These three sites (rs577428580,
+rs563023653, and rs7799652) are at common frequency in
+Figure 4. The Intronic ROI Is Expressed in Human Brain Cells
+(A) Schematic representing the location of the ROI, regions ampliﬁed by RT-PCR, and RNA-seq read pileup in the ROI. RNA-seq data are from fresh human
+prefrontal cortex (Scheckel et al., 2016). Sequencing coverage at each position for the ﬁrst individual (SRR2422918) is indicated with the red bar graph. Individual
+reads are represented as gray segments below the coverage plot.
+(B) RT-PCR analysis of the FOXP2 ROI in U87-MG immortalized human brain cells indicates that the ROI is expressed, but not spliced, by ﬂanking exons in this cell
+type. Expression of the ROI was detected using primers within four section of the ROI (ROI-1 to 4). PCR product was ampliﬁed using combinations of primers from
+the ROI and surrounding exons (Exon 8/ROI or ROI/Exon 9). Positive control (Ctl) is a 101-bp amplicon spanning exons 7–8 of FOXP2, upstream of the ROI. +
+and – indicate RT conditions with and without RT, respectively (±RT). Expected PCR amplicon sizes if splicing occurs from either exon 8 or exon 9 to the ROI are
+shown on the right.
+(C) Sanger sequencing analysis of the ROI ampliﬁed in (B) conﬁrms ampliﬁcation of the expected ROI sequence.
+(D) RT-PCR analysis showing amplicons produced using four independent primer sets within the ROI.
+See also Figures S4, S5, and S6.
+Cell 174, 1424–1435, September 6, 2018
+1431
+
+======================================================================
+PÁGINA 10
+======================================================================
+
+KhoeSan individuals and are seen in Sanger data in some of the
+same individuals present in the NGS datasets. This highlights the
+need for careful evaluation of low-frequency variation in NGS
+data given the tendency of pipelines to generate a high false-
+negative rate in order to minimize false positives (Bobo et al.,
+2016). To summarize, we see an unexpectedly large number of
+common, derived SNPs in the human lineage as compared to
+chimps and the Neanderthal in the ROI. High evolutionary
+constraint among taxa but variability within Homo sapiens is
+compatible with a modiﬁed functional role for this locus in hu-
+mans, such as a recent loss of function.
+The Intronic ROI Is Expressed in Human Brain Cells and
+Resembles an Enhancer Element
+Finally, we followed up on the FOXP2 ROI using in vitro and in vivo
+experiments to investigate its potential current or past functional
+role in the human brain. Using RNA-seq and RT-PCR, we were
+able to detect RNA transcribed from the ROI in human prefrontal
+cortex and in human brain cells in culture (Figures 4, S4, and
+S5A). However, we did not ﬁnd evidence that the ROI encodes
+a novel exon of FOXP2 (Figure S5B). Our assays cannot rule
+out that detection of amplicons in RT-PCR experiments and
+reads in RNA-seq data result from an unspliced FOXP2 tran-
+script. It is also possible that the element is expressed at higher
+levels at speciﬁc developmental stages.
+The potential former function of the ROI remains unclear, but
+several possibilities exist. One possibility is that the ROI codes
+for a long noncoding RNA (lncRNA). lncRNAs have been
+implicated in a variety of biological processes, including devel-
+opmental patterning, behavior, and synaptic plasticity. Mecha-
+nistically, lncRNAs have been shown to affect chromatin states
+through cis- and trans-acting mechanisms, thereby functioning
+to ﬁne-tune gene expression or modulate transcription factor
+activity (Kung et al., 2013). Interestingly, it has been estimated
+that at least 50% of lncRNAs are expressed in the nervous sys-
+tem, and many exhibit cell-type-speciﬁc patterns of neuronal
+expression (Quan et al., 2017; Qureshi and Mehler, 2013).
+It is also possible that the ROI is an enhancer region that is
+transcribed at low levels, termed ‘‘enhancer RNA’’ (eRNA).
+eRNAs were initially discovered in neurons and are transcribed
+by RNA polymerase II (Kim et al., 2010, 2015). Functionally, these
+regions promote activation of their target genes. Consistent with
+this possibility, the ROI houses many transcription factor binding
+sites and hallmarks of regulatory regions (Figure S6), which may
+suggest a regulatory function. A particularly noteworthy binding
+site in the ROI is for POU3F2 (at rs114972925), which has been
+suggested to regulate the expression of FOXP2 (Maricic et al.,
+2013), where the derived allele in humans has reduced binding
+afﬁnity
+compared
+to
+the
+ancestral
+allele.
+Notably,
+since
+enhancers can act at a distance, we cannot rule out that this
+putative enhancer region is controlling expression of a different
+gene. However, given that the nearest gene (MDFIC) is over
+250 kb away and there is no evidence supporting this mode of
+regulation, this possibility is unlikely. Here, we ﬁnd that
+rs114972925 is polymorphic in southern African human popula-
+tions. Therefore, this SNP must not be necessary for language
+function as both alleles persist at high frequency in modern hu-
+man populations. Though perhaps obvious, it is important to
+note that there is no evidence of differences in language ability
+across human populations.
+Conclusions
+In conclusion, we do not ﬁnd evidence that the FOXP2 locus or
+any previously implicated site within FOXP2 is associated with
+recent positive selection in humans. Speciﬁcally, we demon-
+strate that there is no evidence that the original two amino-
+acid substitutions were targeted by a recent sweep limited to
+modern humans <200 kya as suggested by Enard et al. (2002).
+It is possible that these two substitutions were the targets of
+an ancient selective sweep, though an examination of ancient
+selection on this region did not reach signiﬁcance here. We
+also do not ﬁnd consistent evidence to argue that the intronic
+SNP rs114972925, previously discussed in Maricic et al.
+(2013), is responsible for the selective sweep, as we do not
+see evidence for recent selection targeting this region, either.
+Rather, we ﬁnd that the ancestral allele persists at high frequency
+in some modern African populations. This intronic ROI contain-
+ing rs114972925 is unusual in having so many tightly constrained
+sites that are variable within humans compared to other species,
+which is suggestive of a loss of function. Any modiﬁed function of
+the ROI does not appear to be related to language, however, as
+modern southern African populations tolerate high minor allele
+frequencies with no apparent consequences to language faculty.
+We do not dispute the extensive functional evidence supporting
+FOXP2’s important role in the neurological processes related to
+language production (Lai et al., 2001; MacDermot et al., 2005;
+Torres-Ruiz et al., 2016). However, we show that recent natural
+selection in the ancestral Homo sapiens population cannot be
+attributed to the FOXP2 locus and thus Homo sapiens’ develop-
+ment of spoken language. We hypothesize that the ROI contains
+an enhancer element, which, although strongly conserved in
+other species, has recently experienced a loss of function in
+humans, consistent with low expression of the ROI in brain-
+related tissues.
+STAR+METHODS
+Detailed methods are provided in the online version of this paper
+and include the following:
+d KEY RESOURCES TABLE
+d CONTACT FOR REAGENT AND RESOURCE SHARING
+d EXPERIMENTAL MODEL AND SUBJECT DETAILS
+B Datasets
+B Cell cultue for RT-PCR
+B Sanger sequencing of HGDP-CEPH individuals
+d METHOD DETAILS
+B Reverse Transcription and PCR
+B Puriﬁcation and Sequencing of cDNA
+B Sanger sequencing of HGDP-CEPH individuals
+d QUANTIFICATION AND STATISTICAL ANALYSIS
+B Tajima’s D analyses
+B Tajima’s D value stratiﬁed by exon content and gene-
+level constraint
+B Fay and Wu’s H
+B Selection at Different Timescales
+1432
+Cell 174, 1424–1435, September 6, 2018
+
+======================================================================
+PÁGINA 11
+======================================================================
+
+B Haplotype Networks
+B GERP score analysis
+B Balancing Selection Testing
+B Human Brain RNA-seq
+B Open Reading Frame Analysis
+d DATA AND SOFTWARE AVAILABILITY
+SUPPLEMENTAL INFORMATION
+Supplemental Information includes six ﬁgures and one table and can be found
+with this article online at https://doi.org/10.1016/j.cell.2018.06.048.
+ACKNOWLEDGMENTS
+We thank Krishna Veeramah, Gregory T. Smith, and the many scientists whose
+constructive discussions and suggestions at conferences shaped the devel-
+opment of this project. We thank Jeffrey Kidd for providing the fosmid-phased
+genomes. This work was supported by the NIH (IRACDA postdoctoral grant
+K12 GM102778
+for
+E.G.A.;
+Interdisciplinary
+Predoctoral Neuroscience
+Training Grant 2T32MH020068 to A.J.A.; COBRE award P20GM109035 to
+S.R.; and R01 GM118652 to B.M.H. and S.R.), the National Science Founda-
+tion (CAREER Award DBI-1452622 to S.R.), and a Terman Fellowship
+(to J.A.P.).
+AUTHOR CONTRIBUTIONS
+Conceptualization, B.M.H. and E.G.A.; Methodology, B.M.H., E.G.A., A.E.W.,
+and J.A.P.; Formal Analysis, E.G.A.; Investigation, E.G.A., A.J.A., J.A.P., and
+D.M.B.; Writing – Original Draft, E.G.A.; Writing – Review & Editing, E.G.A.,
+B.M.H., A.E.W., S.R., and J.A.P.; Funding Acquisition, E.G.A., B.M.H., and
+S.R.; Resources, A.E.W. and S.R.; and Supervision, B.M.H., S.R., and A.E.W.
+DECLARATION OF INTERESTS
+The authors declare no competing interests.
+Received: January 23, 2018
+Revised: June 15, 2018
+Accepted: June 26, 2018
+Published: August 2, 2018
+REFERENCES
+Auton, A., Fledel-Alon, A., Pfeifer, S., Venn, O., Se´ gurel, L., Street, T., Lefﬂer,
+E.M., Bowden, R., Aneas, I., Broxholme, J., et al. (2012). A ﬁne-scale chim-
+panzee genetic map from population sequencing. Science 336, 193–198.
+Bobo, D., Lipatov, M., Rodriguez-Flores, J.L., Auton, A., and Henn, B.M.
+(2016). False negatives are a signiﬁcant feature of next generation sequencing
+callsets. bioRxiv. https://doi.org/10.1101/066043.
+Cann, H.M., de Toma, C., Cazes, L., Legrand, M.-F., Morel, V., Piouffre, L.,
+Bodmer, J., Bodmer, W.F., Bonne-Tamir, B., Cambon-Thomsen, A., et al.
+(2002). A human genome diversity cell line panel. Science 296, 261–262.
+Chabout, J., Sarkar, A., Patel, S.R., Radden, T., Dunson, D.B., Fisher, S.E., and
+Jarvis, E.D. (2016). A Foxp2 mutation implicated in human speech deﬁcits
+alters sequencing of ultrasonic vocalizations in adult male mice. Front. Behav.
+Neurosci. 10, 197.
+Chiu, Y.-C., Li, M.-Y., Liu, Y.-H., Ding, J.-Y., Yu, J.-Y., and Wang, T.-W. (2014).
+Foxp2 regulates neuronal differentiation and neuronal subtype speciﬁcation.
+Dev. Neurobiol. 74, 723–738.
+Cingolani, P., Platts, A., Wang, L., Coon, M., Nguyen, T., Wang, L., Land,
+S.J., Lu, X., and Ruden, D.M. (2012). A program for annotating and predict-
+ing the effects of single nucleotide polymorphisms, SnpEff: SNPs in the
+genome of Drosophila melanogaster strain w1118; iso-2; iso-3. Fly (Austin)
+6, 80–92.
+Coop, G., Bullaughey, K., Luca, F., and Przeworski, M. (2008). The timing of
+selection at the human FOXP2 gene. Mol. Biol. Evol. 25, 1257–1259.
+Cooper, G.M., Stone, E.A., Asimenos, G., Green, E.D., Batzoglou, S., and
+Sidow, A.; NISC Comparative Sequencing Program (2005). Distribution and
+intensity of constraint in mammalian genomic sequence. Genome Res. 15,
+901–913.
+Danecek, P., Auton, A., Abecasis, G., Albers, C.A., Banks, E., DePristo, M.A.,
+Handsaker, R.E., Lunter, G., Marth, G.T., Sherry, S.T., et al.; 1000 Genomes
+Project Analysis Group (2011). The variant call format and VCFtools. Bioinfor-
+matics 27, 2156–2158.
+Davydov, E.V., Goode, D.L., Sirota, M., Cooper, G.M., Sidow, A., and Batzo-
+glou, S. (2010). Identifying a high fraction of the human genome to be under
+selective constraint using GERP++. PLoS Comput. Biol. 6, e1001025.
+Enard, W., Przeworski, M., Fisher, S.E., Lai, C.S.L., Wiebe, V., Kitano, T., Pa,
+A.P.M., and Pa¨ a¨ bo, S. (2002). Molecular evolution of FOXP2, a gene involved
+in speech and language. Nature 418, 869–872.
+Enard, W., Gehre, S., Hammerschmidt, K., Ho¨ lter, S.M., Blass, T., Somel, M.,
+Bru¨ ckner, M.K., Schreiweis, C., Winter, C., Sohr, R., et al. (2009). A humanized
+version of Foxp2 affects cortico-basal ganglia circuits in mice. Cell 137,
+961–971.
+Fisher, S.E., Vargha-Khadem, F., Watkins, K.E., Monaco, A.P., and Pembrey,
+M.E. (1998). Localisation of a gene implicated in a severe speech and language
+disorder. Nat. Genet. 18, 168–170.
+Flot, J.-F. (2010). seqphase: a web tool for interconverting phase input/output
+ﬁles and fasta sequence alignments. Mol. Ecol. Resour. 10, 162–166.
+Fujita-Jimbo, E., and Momoi, T. (2014). Speciﬁc expression of FOXP2 in cere-
+bellum improves ultrasonic vocalization in heterozygous but not in homozy-
+gous Foxp2 (R552H) knock-in pups. Neurosci. Lett. 566, 162–166.
+Gasteiger, E., Gattiker, A., Hoogland, C., Ivanyi, I., Appel, R.D., and Bairoch, A.
+(2003). ExPASy: The proteomics server for in-depth protein knowledge and
+analysis. Nucleic Acids Res. 31, 3784–3788.
+Grifﬁth, O.L., Montgomery, S.B., Bernier, B., Chu, B., Kasaian, K., Aerts, S.,
+Mahony, S., Sleumer, M.C., Bilenky, M., Haeussler, M., et al.; Open Regulatory
+Annotation Consortium (2008). ORegAnno: an open-access community-
+driven resource for regulatory annotation. Nucleic Acids Res. 36, D107–D113.
+Haesler, S., Wada, K., Nshdejan, A., Morrisey, E.E., Lints, T., Jarvis, E.D., and
+Scharff, C. (2004). FoxP2 expression in avian vocal learners and non-learners.
+J. Neurosci. 24, 3164–3175.
+Henn, B.M., Gignoux, C.R., Jobin, M., Granka, J.M., Macpherson, J.M., Kidd,
+J.M., Rodrı´guez-Botigue´ , L., Ramachandran, S., Hon, L., Brisbin, A., et al.
+(2011). Hunter-gatherer genomic diversity suggests a southern African origin
+for modern humans. Proc. Natl. Acad. Sci. USA 108, 5154–5162.
+Henn, B.M., Cavalli-Sforza, L.L., and Feldman, M.W. (2012). The great human
+expansion. Proc. Natl. Acad. Sci. USA 109, 17758–17764.
+Henn, B.M., Botigue´ , L.R., Peischl, S., Dupanloup, I., Lipatov, M., Maples,
+B.K., Martin, A.R., Musharoff, S., Cann, H., Snyder, M.P., et al. (2016). Distance
+from sub-Saharan Africa predicts mutational load in diverse human genomes.
+Proc. Natl. Acad. Sci. USA 113, E440–E449.
+Hinch, A.G., Tandon, A., Patterson, N., Song, Y., Rohland, N., Palmer, C.D.,
+Chen, G.K., Wang, K., Buxbaum, S.G., Akylbekova, E.L., et al. (2011). The
+landscape of recombination in African Americans. Nature 476, 170–175.
+International HapMap Consortium (2005). A haplotype map of the human
+genome. Nature 437, 1299–1320.
+Kang, H.J., Kawasawa, Y.I., Cheng, F., Zhu, Y., Xu, X., Li, M., Sousa, A.M.M.,
+Pletikos, M., Meyer, K.A., Sedmak, G., et al. (2011). Spatio-temporal transcrip-
+tome of the human brain. Nature 478, 483–489.
+Kaplan, N.L., Darden, T., and Hudson, R.R. (1988). The coalescent process in
+models with selection. Genetics 120, 819–829.
+Kent, W.J. (2002). BLAT–the BLAST-like alignment tool. Genome Res. 12,
+656–664.
+Cell 174, 1424–1435, September 6, 2018
+1433
+
+======================================================================
+PÁGINA 12
+======================================================================
+
+Kent, W.J., Sugnet, C.W., Furey, T.S., Roskin, K.M., Pringle, T.H., Zahler, A.M.,
+and Haussler, D. (2002). The human genome browser at UCSC. Genome Res.
+12, 996–1006.
+Kim, T.-K., Hemberg, M., Gray, J.M., Costa, A.M., Bear, D.M., Wu, J., Harmin,
+D.A., Laptewicz, M., Barbara-Haley, K., Kuersten, S., et al. (2010). Widespread
+transcription at neuronal activity-regulated enhancers. Nature 465, 182–187.
+Kim, T.-K., Hemberg, M., and Gray, J.M. (2015). Enhancer RNAs: a class of
+long noncoding RNAs synthesized at enhancers. Cold Spring Harb. Perspect.
+Biol. 7, a018622.
+Klein, R.G. (2000). Archeology and the evolution of human behavior. Evol.
+Anthropol. 9, 17–36.
+Konopka, G., Bomar, J.M., Winden, K., Coppola, G., Jonsson, Z.O., Gao, F.,
+Peng, S., Preuss, T.M., Wohlschlegel, J.A., and Geschwind, D.H. (2009).
+Human-speciﬁc transcriptional regulation of CNS development genes by
+FOXP2. Nature 462, 213–217.
+Koressaar, T., and Remm, M. (2007). Enhancements and modiﬁcations of
+primer design program Primer3. Bioinformatics 23, 1289–1291.
+Krause, J., Lalueza-Fox, C., Orlando, L., Enard, W., Green, R.E., Burbano,
+H.A., Hublin, J.-J., Ha¨ nni, C., Fortea, J., de la Rasilla, M., et al. (2007). The
+derived FOXP2 variant of modern humans was shared with Neandertals.
+Curr. Biol. 17, 1908–1912.
+Kuhlwilm, M., Gronau, I., Hubisz, M.J., de Filippo, C., Prado-Martinez, J.,
+Kircher, M., Fu, Q., Burbano, H.A., Lalueza-Fox, C., de la Rasilla, M., et al.
+(2016). Ancient gene ﬂow from early modern humans into Eastern Neander-
+thals. Nature 530, 429–433.
+Kung, J.T.Y., Colognori, D., and Lee, J.T. (2013). Long noncoding RNAs: past,
+present, and future. Genetics 193, 651–669.
+Lai, C.S., Fisher, S.E., Hurst, J.A., Levy, E.R., Hodgson, S., Fox, M., Jeremiah,
+S., Povey, S., Jamison, D.C., Green, E.D., et al. (2000). The SPCH1 region on
+human 7q31: genomic characterization of the critical interval and localization
+of translocations associated with speech and language disorder. Am. J.
+Hum. Genet. 67, 357–368.
+Lai, C.S., Fisher, S.E., Hurst, J.A., Vargha-Khadem, F., and Monaco, A.P.
+(2001). A forkhead-domain gene is mutated in a severe speech and language
+disorder. Nature 413, 519–523.
+Lai, C.S.L., Gerrelli, D., Monaco, A.P., Fisher, S.E., and Copp, A.J. (2003).
+FOXP2 expression during brain development coincides with adult sites of
+pathology in a severe speech and language disorder. Brain 126, 2455–2462.
+Li, W., Cowley, A., Uludag, M., Gur, T., McWilliam, H., Squizzato, S., Park,
+Y.M., Buso, N., and Lopez, R. (2015). The EMBL-EBI bioinformatics web
+and programmatic tools framework. Nucleic Acids Res. 43 (W1), W580–W584.
+Librado, P., and Rozas, J. (2009). DnaSP v5: a software for comprehensive
+analysis of DNA polymorphism data. Bioinformatics 25, 1451–1452.
+MacDermot, K.D., Bonora, E., Sykes, N., Coupe, A.-M., Lai, C.S.L., Vernes,
+S.C., Vargha-Khadem, F., McKenzie, F., Smith, R.L., Monaco, A.P., and
+Fisher, S.E. (2005). Identiﬁcation of FOXP2 truncation as a novel cause of
+developmental speech and language deﬁcits. Am. J. Hum. Genet. 76,
+1074–1080.
+Maricic, T., Gu¨ nther, V., Georgiev, O., Gehre, S., Curlin, M., Schreiweis, C.,
+Naumann, R., Burbano, H.A., Meyer, M., Lalueza-Fox, C., et al. (2013).
+A recent evolutionary change affects a regulatory element in the human
+FOXP2 gene. Mol. Biol. Evol. 30, 844–852.
+Meyer, M., Kircher, M., Gansauge, M.-T., Li, H., Racimo, F., Mallick, S.,
+Schraiber, J.G., Jay, F., Pru¨ fer, K., de Filippo, C., et al. (2012). A high-coverage
+genome sequence from an archaic Denisovan individual. Science 338,
+222–226.
+Montgomery, S.B., Grifﬁth, O.L., Sleumer, M.C., Bergman, C.M., Bilenky, M.,
+Pleasance, E.D., Prychyna, Y., Zhang, X., and Jones, S.J.M. (2006).
+ORegAnno: an open access database and curation system for literature-
+derived promoters, transcription factor binding sites and regulatory variation.
+Bioinformatics 22, 637–640.
+O’Connell, J., Gurdasani, D., Delaneau, O., Pirastu, N., Ulivi, S., Cocca, M.,
+Traglia, M., Huang, J., Huffman, J.E., Rudan, I., et al. (2014). A general
+approach for haplotype phasing across the full spectrum of relatedness.
+PLoS Genet. 10, e1004234.
+Pinel, P., Fauchereau, F., Moreno, A., Barbot, A., Lathrop, M., Zelenika, D., Le
+Bihan, D., Poline, J.-B., Bourgeron, T., and Dehaene, S. (2012). Genetic vari-
+ants of FOXP2 and KIAA0319/TTRAP/THEM2 locus are associated with
+altered brain activation in distinct language-related regions. J. Neurosci. 32,
+817–825.
+Pru¨ fer, K., Racimo, F., Patterson, N., Jay, F., Sankararaman, S., Sawyer, S.,
+Heinze, A., Renaud, G., Sudmant, P.H., de Filippo, C., et al. (2014). The com-
+plete genome sequence of a Neanderthal from the Altai Mountains. Nature
+505, 43–49.
+Pru¨ fer, K., de Filippo, C., Grote, S., Mafessoni, F., Korlevic, P., Hajdinjak, M.,
+Vernot, B., Skov, L., Hsieh, P., Peyre´ gne, S., et al. (2017). A high-coverage
+Neandertal genome from Vindija Cave in Croatia. Science 358, 655–658.
+Przeworski, M., Coop, G., and Wall, J.D. (2005). The signature of positive
+selection on standing genetic variation. Evolution 59, 2312–2323.
+Ptak, S.E., Enard, W., Wiebe, V., Hellmann, I., Krause, J., Lachmann, M., and
+Pa¨ a¨ bo, S. (2009). Linkage disequilibrium extends across putative selected
+sites in FOXP2. Mol. Biol. Evol. 26, 2181–2184.
+Quan, Z., Zheng, D., and Qing, H. (2017). Regulatory roles of long non-coding
+RNAs in the central nervous system and associated neurodegenerative dis-
+eases. Front. Cell. Neurosci. 11, 175.
+Qureshi, I.A., and Mehler, M.F. (2013). Long non-coding RNAs: novel targets
+for nervous system disease diagnosis and therapy. Neurotherapeutics 10,
+632–646.
+Racimo, F., Sankararaman, S., Nielsen, R., and Huerta-Sa´ nchez, E. (2015).
+Evidence for archaic adaptive introgression in humans. Nat. Rev. Genet. 16,
+359–371.
+Rasmussen, M.D., Hubisz, M.J., Gronau, I., and Siepel, A. (2014). Genome-
+wide inference of ancestral recombination graphs. PLoS Genet. 10, e1004342.
+Rech, G.E., Sanz-Martı´n, J.M., Anisimova, M., Sukno, S.A., and Thon, M.R.
+(2014). Natural selection on coding and noncoding DNA sequences is associ-
+ated with virulence genes in a plant pathogenic fungus. Genome Biol. Evol. 6,
+2368–2379.
+Reimers-Kipping, S., Hevers, W., Pa¨ a¨ bo, S., and Enard, W. (2011). Humanized
+Foxp2 speciﬁcally affects cortico-basal ganglia
+circuits. Neuroscience
+175, 75–84.
+Robinson, J.T., Thorvaldsdo´ ttir, H., Winckler, W., Guttman, M., Lander, E.S.,
+Getz, G., and Mesirov, J.P. (2011). Integrative genomics viewer. Nat.
+Biotechnol. 29, 24–26.
+Ronen, R., Udpa, N., Halperin, E., and Bafna, V. (2013). Learning natural selec-
+tion from the site frequency spectrum. Genetics 195, 181–193.
+Scheckel, C., Drapeau, E., Frias, M.A., Park, C.Y., Fak, J., Zucker-Scharff, I.,
+Kou, Y., Haroutunian, V., Ma’ayan, A., Buxbaum, J.D., and Darnell, R.B.
+(2016). Regulatory consequences of neuronal ELAV-like protein binding to
+coding and non-coding RNAs in human brain. eLife 5, pii: e10421.
+Shu, W., Yang, H., Zhang, L., Lu, M.M., and Morrisey, E.E. (2001). Character-
+ization of a new subfamily of winged-helix/forkhead (Fox) genes that are
+expressed in the lung and act as transcriptional repressors. J. Biol. Chem.
+276, 27488–27497.
+Shu, W., Cho, J.Y., Jiang, Y., Zhang, M., Weisz, D., Elder, G.A., Schmeidler, J.,
+De Gasperi, R., Sosa, M.A.G., Rabidou, D., et al. (2005). Altered ultrasonic
+vocalization in mice with a disruption in the Foxp2 gene. Proc. Natl. Acad.
+Sci. USA 102, 9643–9648.
+Song, S., Sliwerska, E., Emery, S., and Kidd, J.M. (2016). Modeling human
+population separation history using physically phased genomes. Genetics
+205, 385–395.
+Spaniel, F., Hora´ cek, J., Tintera, J., Ibrahim, I., Nova´ k, T., Cerma´ k, J., Klı´rova´ ,
+M., and Ho¨ schl, C. (2011). Genetic variation in FOXP2 alters grey matter con-
+centrations in schizophrenia patients. Neurosci. Lett. 493, 131–135.
+Spiteri, E., Konopka, G., Coppola, G., Bomar, J., Oldham, M., Ou, J., Vernes,
+S.C., Fisher, S.E., Ren, B., and Geschwind, D.H. (2007). Identiﬁcation of the
+1434
+Cell 174, 1424–1435, September 6, 2018
+
+======================================================================
+PÁGINA 13
+======================================================================
+
+transcriptional targets of FOXP2, a gene linked to speech and language, in
+developing human brain. Am. J. Hum. Genet. 81, 1144–1157.
+Staes, N., Sherwood, C.C., Wright, K., de Manuel, M., Guevara, E.E., Marques-
+Bonet, T., Kru¨ tzen, M., Massiah, M., Hopkins, W.D., Ely, J.J., and Bradley, B.J.
+(2017). FOXP2 variation in great ape populations offers insight into the evolu-
+tion of communication skills. Sci. Rep. 7, 16866.
+Stephens, M., Smith, N.J., and Donnelly, P. (2001). A new statistical method for
+haplotype reconstruction from population data. Am. J. Hum. Genet. 68,
+978–989.
+Teramitsu, I., Poopatanapong, A., Torrisi, S., and White, S.A. (2010). Striatal
+FoxP2 is actively regulated during songbird sensorimotor learning. PLoS
+ONE 5, e8548.
+1000 Genomes Project Consortium, Abecasis, G.R., Auton, A., Brooks, L.D.,
+DePristo, M.A., Durbin, R.M., Handsaker, R.E., Kang, H.M., Marth, G.T.,
+McVean, G.A., et al. (2012). An integrated map of genetic variation from
+1,092 human genomes. Nature 491, 56–65.
+Torres-Ruiz, R., Benitez-Burraco, A., Martinez-Lage, M., Rodriguez-Perales,
+S., and Garcia-Bellido, P. (2016). Functional genetic characterization by
+CRISPR-Cas9 of two enhancers of FOXP2 in a child with speech and language
+impairment. bioRxiv. https://doi.org/10.1101/064196.
+Uren, C., Kim, M., Martin, A.R., Bobo, D., Gignoux, C.R., van Helden, P.D.,
+Mo¨ ller, M., Hoal, E.G., and Henn, B.M. (2016). Fine-scale human population
+structure in Southern Africa reﬂects ecogeographic boundaries. Genetics
+204, 303–314.
+Wakeley, J. (2008). Coalescent Theory: An Introduction (W. H. Freeman).
+Yu, F., Keinan, A., Chen, H., Ferland, R.J., Hill, R.S., Mignault, A.A., Walsh,
+C.A., and Reich, D. (2009). Detecting natural selection by empirical compari-
+son to random regions of the genome. Hum. Mol. Genet. 18, 4853–4867.
+Cell 174, 1424–1435, September 6, 2018
+1435
+
+======================================================================
+PÁGINA 14
+======================================================================
+
+STAR+METHODS
+KEY RESOURCES TABLE
+REAGENT or RESOURCE
+SOURCE
+IDENTIFIER
+Chemicals, Peptides, and Recombinant Proteins
+PowerUp SYBR Green Master Mix
+Applied Biosystems -
+ThermoFisher Scientiﬁc
+Catalog #: A25918
+Critical Commercial Assays
+High-Capacity cDNA Reverse Transcription Kit
+with RNase Inhibitor
+Applied Biosystems -
+ThermoFisher Scientiﬁc
+Catalog #: 4374966
+QIAquick Gel Extraction Kit
+QIAGEN
+Catalog #: 28704
+RNeasy Mini Kit
+QIAGEN
+Catalog #: 74104
+Deposited Data
+Sanger individual FASTA ﬁles for the FOXP2 ROI
+This paper
+GenBank: MH234124 - MH234217
+RNA-seq data from fresh human prefontal cortex
+Scheckel et al., 2016
+GEO: PRJNA232669
+Human reference genome NCBI build 37, GRCh37
+Genome Reference Consortium
+NBCI: PRJNA31257
+Human Genome Diversity Panel genomes
+Human Genome Diversity Panel
+http://hagsc.org/hgdp/ﬁles.html
+1000 Genomes Project genomes
+1000 Genomes Project
+http://www.internationalgenome.org/
+Human Ancestor DNA sequence
+1000 Genomes Project
+ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/
+phase1/analysis_results/supporting/
+ancestral_alignments/
+PanMap Chimpanzee genomes
+Auton et al., 2012
+http://panmap.uchicago.edu/data.html
+Altai Neanderthal genome
+Pru¨ fer et al., 2014
+http://www.eva.mpg.de/neandertal/index.html
+Vindija Cave Neanderthal genome
+Pru¨ fer et al., 2017
+https://www.eva.mpg.de/neandertal/
+draft-neandertal-genome/data.html
+Denisovan genome
+Meyer et al., 2012
+https://www.eva.mpg.de/denisova/index.html
+HapMap Combined Recombination Map
+International HapMap
+Consortium, 2005
+ftp://ftp.ncbi.nlm.nih.gov/hapmap/
+African American recombination map
+Hinch et al., 2011
+http://www.well.ox.ac.uk/anjali/AAmap/
+Experimental Models: Cell Lines
+HGDP-CEPH cell lines, used for Sanger
+SNP validation
+Cann et al., 2002
+http://www.cephb.fr/en/hgdp_panel.php
+Human U87-MG cells
+ATCC
+U-87 MG, ATCC HTB-14
+Oligonucleotides
+Primers for FOXP2 ROI PCR and Sanger sequencing
+This paper
+GenBank: MH234124 - MH234217
+Primers for RT-PCR of the FOXP2 ROI
+This paper
+STAR Methods; Method Details
+Software and Algorithms
+ARGweaver
+Rasmussen et al., 2014
+https://github.com/mdrasmus/argweaver
+Clustal Omega
+Li et al., 2015
+https://www.ebi.ac.uk/Tools/msa/clustalo/
+DNA Alignment
+Fluxus technologies
+http://www.ﬂuxus-engineering.com/align.htm
+DNAsp v5
+Librado and Rozas, 2009
+http://www.ub.edu/dnasp/
+ExPASy Translate tool
+Gasteiger et al., 2003
+https://web.expasy.org/translate/
+FASTX-toolkit
+Hannon Lab
+http://hannonlab.cshl.edu/fastx_toolkit/
+HISAT2
+Kim et al., 2015
+https://ccb.jhu.edu/software/hisat2/index.shtml
+Integrated Genomics Viewer
+Robinson et al., 2011
+https://software.broadinstitute.org/software/igv/
+Network 4.6.1.1
+Fluxus technologies
+http://www.ﬂuxus-engineering.com/
+sharenet.htm
+PHASE
+Stephens et al., 2001
+http://stephenslab.uchicago.edu/phase/
+download.html
+Primer3
+Koressaar and Remm, 2007
+http://bioinfo.ut.ee/primer3-0.4.0/
+(Continued on next page)
+e1
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+
+======================================================================
+PÁGINA 15
+======================================================================
+
+CONTACT FOR REAGENT AND RESOURCE SHARING
+Further information and requests for resources and reagents should be directed to and will be fulﬁlled by the Lead Contact, Elizabeth
+Atkinson (eatkinso@broadinstitute.org).
+EXPERIMENTAL MODEL AND SUBJECT DETAILS
+Datasets
+The human sequences used for population genetic analyses are 53 adult human genomes from global human populations sequenced
+as part of the Human Genome Diversity Panel (HGDP) (Henn et al., 2016) and a subset of representative individuals from the 1000
+Genomes Project phase 1 (1000 Genomes Project Consortium et al., 2012). The populations represented by HGDP include two
+from Africa (KhoeSan, Mbuti) and four populations whose ancestors underwent the Out-of-Africa (OoA) expansion (Maya, Yakut,
+Cambodian, Mozabite). The subset of individuals from the 1000 Genomes Project used in comparisons includes individuals from
+the following populations: GBR, JPT, CHB, TSI, PEL, MXL (OoA) and the YRI and LWK (African). Subject details, including age
+and sex where available, for all HGDP individuals can be found at http://hagsc.org/hgdp/ﬁles.html and 1000G individuals can be
+found at http://www.internationalgenome.org/. We did not treat males and females or different aged individuals differently across
+computational analyses in this article as we are only interested in autosomal DNA sequence variation unrelated to individual
+phenotypes.
+The chimpanzees used as an outgroup were a population of 10 individuals from the PanMap dataset (Auton et al., 2012). Three
+ancient hominin genomes were included for comparison with modern genomes: the Altai Neanderthal (Pru¨ fer et al., 2014), which
+is a composite genome of several individuals with an average of 52x coverage, the Vindija Cave Neanderthal (Pru¨ fer et al., 2017)
+and the Denisovan (Meyer et al., 2012).
+Cell cultue for RT-PCR
+U87-MG immortalized cells were purchased from ATCC and cultured in DMEM with 10% fetal bovine serum (Invitrogen) and 1%
+penicillin/streptomycin/glutamine. U87-MG cells are derived from brain tissue of an adult male.
+Sanger sequencing of HGDP-CEPH individuals
+Sanger sequencing of the ROI was conducted on DNA from 40 HGDP-CEPH immortalized lymphoblastoid cell lines derived from
+global adult human samples (Cann et al., 2002), including both African and non-African individuals and all those in whom we had
+detected the alternate allele in the ROI. This was done in order to verify the presence of the SNPs we observed using next-generation
+sequencing data. We did not treat males and females differently, as sex should not affect the sequence of this autosomal region.
+Extracted DNA from the HGDP-CEPH cell lines was purchased from Foundation Jean Dausset-CEPH (Paris, France). DNA samples
+are distributed dissolved in TE (10:1) at a concentration of 60ng/mL, with 5 mg of DNA per well. The speciﬁc cell lines/individuals
+that we Sanger sequenced are as follows:
+Continued
+REAGENT or RESOURCE
+SOURCE
+IDENTIFIER
+seqPhase
+Flot, 2010
+http://seqphase.mpg.de/seqphase/
+Sequencher version 5.4.6
+Gene Codes Corporation
+www.genecodes.com
+Shapeit2
+O’Connell et al., 2014
+http://mathgen.stats.ox.ac.uk/
+genetics_software/shapeit/shapeit.html
+SNPeff
+Cingolani et al., 2012
+http://snpeff.sourceforge.net/
+The Human Genome Browser at UCSC
+Kent et al., 2002
+https://genome.ucsc.edu/index.html
+VCFtools
+Danecek et al., 2011
+https://vcftools.github.io/examples.html
+Other
+Scripts and related code for computational
+analysis
+This paper
+https://github.com/eatkinson or
+email eatkinso@broadinstitute.org
+Individual ID
+Population
+Sex
+HGDP00712
+Cambodian
+F
+HGDP00713
+Cambodian
+F
+HGDP00716
+Cambodian
+M
+HGDP00719
+Cambodian
+F
+(Continued on next page)
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+e2
+
+======================================================================
+PÁGINA 16
+======================================================================
+
+METHOD DETAILS
+Reverse Transcription and PCR
+Total RNA was isolated using the RNeasy RNA Puriﬁcation (QIAGEN) with an on-column DNase digestion (QIAGEN). Total RNA (1 ug)
+was reverse transcribed using the High Capacity cDNA Reverse Transcription Kit (Applied Biosystems) according to the manufac-
+turer’s protocol. After reverse transcription, cDNA was diluted 1:5 dH2O and 1.9ul was used for PCR on the BioRad C1000 Touch
+Continued
+Individual ID
+Population
+Sex
+HGDP00720
+Cambodian
+M
+HGDP00721
+Cambodian
+F
+HGDP00987
+HGDP San
+M
+HGDP00991
+HGDP San
+M
+HGDP00992
+HGDP San
+M
+HGDP01029
+HGDP San
+M
+HGDP01032
+HGDP San
+M
+HGDP01036
+HGDP San
+M
+SA007
+Khomani San
+F
+SA017
+Khomani San
+F
+SA036
+Khomani San
+F
+SA043
+Khomani San
+F
+SA053
+Khomani San
+M
+SA055
+Khomani San
+M
+SA057
+Khomani San
+M
+HGDP00449
+Mbuti
+M
+HGDP00456
+Mbuti
+M
+HGDP00462
+Mbuti
+M
+HGDP00471
+Mbuti
+F
+HGDP00474
+Mbuti
+M
+HGDP00476
+Mbuti
+F
+HGDP01081
+Mbuti
+M
+HGDP01258
+Mozabite
+M
+HGDP01259
+Mozabite
+M
+HGDP01262
+Mozabite
+M
+HGDP01264
+Mozabite
+M
+HGDP01267
+Mozabite
+F
+HGDP01274
+Mozabite
+F
+HGDP01275
+Mozabite
+F
+HGDP01277
+Mozabite
+F
+HGDP00213
+Pathan
+M
+HGDP00222
+Pathan
+M
+HGDP00232
+Pathan
+F
+HGDP00237
+Pathan
+F
+HGDP00239
+Pathan
+F
+HGDP00243
+Pathan
+M
+HGDP00247
+Pathan
+F
+HGDP00258
+Pathan
+M
+HGDP00950
+Yakut
+M
+HGDP00955
+Yakut
+F
+HGDP00960
+Yakut
+M
+HGDP00963
+Yakut
+F
+HGDP00964
+Yakut
+M
+e3
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+
+======================================================================
+PÁGINA 17
+======================================================================
+
+Thermal Cycler using PowerUp SYBR Green Master Mix (BioRad) according to the manufacturer’s protocol. Primers were designed
+using
+Primer3
+software
+(Koressaar
+and
+Remm,
+2007).
+ROI
+primers
+were
+designed
+in
+the
+intronic
+region
+of
+chr7:
+114,288,164-114,290,415 (hg19 coordinates). To determine the length of the expressed product in the ROI, the ROI was separated
+into approximate 500 bp sections. Primers were designed within those sections, RT-PCR was performed, and then analyzed on an
+agarose gel. Other FOXP2 isoform primers and primers for the exons surrounding the ROI were designed to span one intron. We
+highlight that the RT reactions were primed with random primers and that we used total RNA, eliminating any concern that we would
+only be isolating polyA RNA and thus missing enhancer RNAs or long non-coding RNAs that are not polyadenylated in these tests.
+Primer Sets Used for RT-PCR (all primers listed 50 to 30):
+Puriﬁcation and Sequencing of cDNA
+Ampliﬁed cDNA was run on a 2% agarose and the 130 bp product corresponding to the ROI was isolated and then puriﬁed with the
+QIAquick Gel Extraction Kit (QIAGEN). The puriﬁed product was then prepped for sequencing according to Genewiz speciﬁcations.
+Sequencing results were conﬁrmed by comparison to GRCh37 with BLAT (Kent, 2002; Kent et al. 2002).
+Sanger sequencing of HGDP-CEPH individuals
+Seven overlapping forward (F) and reverse (R) sequencing primers were designed to fully capture the ROI in the 40 HGDP-CEPH
+and sKhomani San individuals with at least a several hundred bp buffer on either end. Raw output ﬁles were processed and manually
+inspected in Sequencher (Sequencher version 5.4.6 DNA sequence analysis software, Gene Codes Corporation, Ann Arbor, MI.
+http://www.genecodes.com/). All polymorphic sites observed in the HGDP NGS genomes were manually validated across the
+individuals passing Sanger QC. The allele frequencies reported in Table 2 reﬂect the corrected frequencies of all SNPs post-Sanger
+validation of these sites. Primer sequences are as follows:
+FOXP2-Ctl-F
+CATCATTCCATAGTGAATGGACAG
+FOXP2-Ctl-R
+CCATGGCCATAGAGAGTGTG
+FOXP2-ROI1-F
+AGGCAGCATGGCTACAAAAT
+FOXP2-ROI1-R
+GATGCCTTAGTTTTCAGAGATGG
+FOXP2-ROI2-F
+CTTTCTGAAGGCACCCTTTG
+FOXP2-ROI2-R
+AGAGCAAAGCAAGCTCTGGA
+FOXP2-ROI3-F
+CCACTTGGTCCTTTTGAAGC
+FOXP2-ROI3-R
+ATGTCCCTTGCAGGAAGTTG
+FOXP2-ROI4-F
+AAGCAGTAAACAAGTGTAGAAAATCA
+FOXP2-ROI4-R
+AGGGTGTAAATGCAGGAAGC
+FOXP2-Int1-F
+TTTTTCACATTACATCTCAAACAAAC
+FOXP2-Int1-R
+ATGTGTTATACATAAGCAACTGTCCT
+FOXP2-Int2-F
+TTGAGCCCACTTGGGTAAAT
+FOXP2-Int2-R
+ATGGGCAAAGTAAGGCAACA
+FOXP2-Exon8-Intron F
+GGCTGTGAAAGCATTTGTGA
+FOXP2-Exon8-Intron R
+AATGTGCCTAAAATGCCCATA
+FOXP2-Exon9-Intron F
+GCCTATGCCACTAAGATCGAC
+FOXP2-Exon9-Intron R
+ATTTGCACTCGACACTGAGC
+Primer Name
+Probe Sequence
+PCR F primer
+AGAAAGGCAGGATGGCTAGT
+PCR R primer
+TGTGAACCTGTGAGGAGGAT
+Seq Primer 1 F
+TGAAGAGCAATAGAAAACAGTGGA
+Seq Primer 2 R
+GCTGCTTCAAAAGGACCAAG
+Seq Primer 3 F
+CCAGAGCTTGCTTTGCTCTT
+Seq Primer 4 R
+TGAACTCTTGGGGAACACAA
+Seq Primer 5 R
+AATGATGTGGTCGACTGACG
+Seq Primer 6 R
+CCAGAGCTGCCACTTTCTTT
+Seq Primer 7 F
+AGGGAGATGTGGCAGAGGTA
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+e4
+
+======================================================================
+PÁGINA 18
+======================================================================
+
+QUANTIFICATION AND STATISTICAL ANALYSIS
+Tajima’s D analyses
+As every dataset will have variation in the range of Tajima’s D values that can be expected based on the component individuals’
+population history, we designed a test to control for background D values in each dataset/subpopulation separately and provide
+a means to visualize an exceptional value. To build a distribution of expectations throughout the autosomes in each individual
+dataset, we calculated D for contiguous non-overlapping windows of the autosomes of the same bp length as the FOXP2
+gene (773,205 bp). These estimates provide the background range of D values in a given dataset, and thus represent the neutral
+expectations for D and a dataset/population-speciﬁc way to assess deviations from ‘‘normal’’ values. To ensure accurate calculation
+of D, we excluded windows that contained fewer than 5 SNPs, as these could produce unreliable estimates. For population subset-
+speciﬁc calculations (i.e., African, OoA), new background distributions were created for the relevant subset of individuals for direct
+comparison of D in FOXP2 to those individuals’ expected background values. This provides an indirect means to control for the
+population history of a particular group of interest. All calculations were conducted using VCFtools (Danecek et al., 2011). A signif-
+icantly exceptional D value for FOXP2 is represented by the value lying in a 5% tail of the empirical distribution of genome-wide
+Tajima’s D values for each dataset.
+We additionally carried out a ‘‘gene crawl’’ analysis across the length of FOXP2 to visualize variation in the value of D across the
+gene as a factor of window size. For this, we calculated D in windows of 1500 bp and 6kb in both the HGDP genomes and 1000G
+datasets, again ﬁltering for only regions that contained at least 5 SNPs so as not to bias results. In each dataset, we again calculated
+D in the full population, and subsequently in African and OoA individuals seperately.
+Tajima’s D value stratiﬁed by exon content and gene-level constraint
+There is evidence that different genomic elements will produce different values of D (Rech et al., 2014). In order to compare D in
+FOXP2 against genic regions under similar levels of selective constraint, we conducted two sets of null tests. First, we ran an
+additional batch of population-stratiﬁed selection tests in both HGDP and 1000G to create a background distribution of D values
+based on genes with similar percent exon sequence to FOXP2. Our goal with this test was to assess whether FOXP2 shows an
+exceptional signal of selection when compared to other genes that are similar in exonic content (and thereby potentially subject
+to similar selection pressures), while controlling for population structure as in our previous analyses. The FOXP2 canonical transcript
+is 2.311% exonic. We thus considered comparable genes to be those in which exons represented 1%–4% of the total sequence
+length in the canonical transcript. Of all UCSC knownGene canonical transcripts, 3166 other genes exist in this comparable class,
+and we refer to these genes as ‘‘exon content-matched genes.’’ We do not ﬁnd evidence for selection at FOXP2 in any data subset
+when comparing to exon content-matched genes (Figures S1A–S1F).
+We additionally checked to see if FOXP2 experienced an aberrant amount of gene-level constraint compared to other autosomal
+genes, which could also skew D values. To check for the direct possibility of gene-level constraint affecting results, we compared the
+average gene-level GERP value of FOXP2 to the average genic GERP scores for all autosomal genes. We obtained gene-level scores
+by averaging the site-wise GERP value of all variants present within the canonical gene boundaries in the HGDP dataset. FOXP2 does
+not appear exceptional compared to the background distribution of gene-level GERP scores for autosomal genes (considering only
+genes that contain at least 5 SNPs) (Figure S1G). Therefore, we do not believe that overall gene-level constraint is exerting a biasing
+inﬂuence over our estimate of Tajima’s D in FOXP2.
+Fay and Wu’s H
+Tests for Fay and Wu’s H were conducted using the DnaSP software program (Librado and Rozas, 2009). H was calculated on
+the entire FOXP2 gene region in the HGDP genomes (containing 2512 SNPs) using comparable population subsets to tests of
+D. Speciﬁcally, H was calculated for the entire pooled HGDP population, African and OoA subsets. When calculating H on the pooled
+sample, a strongly negative value was obtained (H = 2.993), traditionally interpreted as evidence for a a selective sweep. When
+calculated on only the OoA individuals, H remained negative but still non-signiﬁcant (H = 0.571). When calculated on the African
+individuals only, H was positive (H = 5.983). We used the 1000 genomes human ancestor sequence generated by 6 primate species
+EPO alignments to orient HGDP variants to derived versus ancestral state.
+Selection at Different Timescales
+The ability for statistical methods to detect the signatures of natural selection in modern human genomes depends on several factors,
+including the depth in time of the selective event, the strength of the event, and the starting allele frequency of the variant(s) in ques-
+tion. Tajima’s D is most powerful for strong, complete or near-complete sweeps, with power to detect selection decreasing with
+increased elapsed since the sweep. Under very strong selection (s = 0.1), D has been demonstrated to perform best at a time-frame
+of 700-2000 generations ago (Ronen et al., 2013) and for weaker selective scenarios (s = 0.01) to be best powered at
+1700 generations ago (50 kya). Fay and Wu’s H can detect events slightly deeper back in time; it performs well under medium
+strength selective regimes at 2000 generations ago, 60 kya in humans, as it is not affected by the inﬂation of low-frequency alleles
+that accumulate after ﬁxation. The power of both statistics tapers off by 3000 generations, 90 kya. As can be noted from these time
+frames, both of these analyses are equipped to detect recent selection, meaning a selective sweep occurring after the Homo sapiens
+e5
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+
+======================================================================
+PÁGINA 19
+======================================================================
+
+populations diverge. We employed these statistics to replicate the original FOXP2 work and assess whether there is evidence of
+recent selection at FOXP2 in the modern human lineage, which is how the canonical hypothesis for FOXP2 stood.
+The McDonald-Kreitman test is designed to detect selection between species, and therefore can be used to examine whether
+there is evidence instead for ancient selection (> 200 kya) on FOXP2. The MK test compares the number of variable sites that are
+polymorphic within a species versus ﬁxed between species for the classes of nonsynonymous versus synonymous in order to
+estimate the proportion of substitutions that experienced positive selection between species. We ran the McDonald-Kreitman
+test on the FOXP2 coding sequence comparing the HGDP genomes to a population of 10 chimpanzees (Auton et al., 2012). We found
+11 ﬁxed synonymous substitutions, 16 polymorphic synonymous sites, 2 ﬁxed non-synonymous substitutions, and 6 polymorphic
+non-synonymous sites. This results in a non-signiﬁcant (p = 0.68) McDonald-Kreitman value of 1.0625. A negative test result is often
+interpreted to suggest positive selection, though it did not reach signiﬁcance in this case.
+Haplotype Networks
+For genomic data, the program Shapeit2 (O’Connell et al., 2014) was used to phase chromosome 7 of the HGDP and 1000G datasets,
+informed by the HapMap combined b37 recombination map. Phased ﬁles were trimmed to include only the FOXP2 region of interest
+and converted to FASTA format for manual inspection in the program DNA Alignment (Fluxus technologies). We generated median-
+joining haplotype networks (which allows for multi-allelic sites) for the HGDP and 1000G datasets and for varying segments of the
+gene, retaining branch lengths proportionate to mutational differences and node size proportionate to the number of haplotype
+samples, in the program Network 4.6.1.1 (Fluxus Technologies).
+For Sanger sequencing data, we aligned individual fasta ﬁles to each other with Clustal Omega (Li et al., 2015) and phased them
+using the PHASE program (Stephens et al., 2001) with formatting scripts implemented with seqPhase (Flot, 2010). Haplotype
+visualization then followed the same pipeline as for genomic data.
+GERP score analysis
+GERP scores provide a measure of functional constraint based on DNA sequence conservation across a multi-species alignment.
+Higher GERP scores imply greater DNA sequence conservation. The average GERP score for the human autosomes is 0.04
+(Davydov et al., 2010), and values greater than 3 are generally considered to be evolutionarily exceptional. Constraint intensity at
+each individual alignment position in our datasets was quantiﬁed and annotated in the VCF ﬁle using SNPeff (Cingolani et al.,
+2012) in terms of a ‘‘rejected substitutions’’ (RS) score, deﬁned as the number of substitutions expected under neutrality minus
+the number of substitutions observed at the position. These scores are equivalent in their interpretation to GERP scores. We used
+a standard threshold of RS > 3 as indicative of a signiﬁcantly high GERP score; in other words, a strongly conserved stretch of
+DNA sequence.
+Examining FOXP2 with GERP scores in mind, we discovered a 2251 bp area in intron 9 that contains a cluster of extremely highly
+conserved SNPs (6 SNPs with GERP > 3 in the 1000G and 7 SNPs in HGDP). We next assessed both whether it is unusual for an area
+of this size to have SNPs with so high an average GERP score and if it is unusual to ﬁnd an area of this size containing this many
+high-GERP scoring SNPs. To do this, we tabulated the total number of SNPs, the number of high-GERP SNPs (RS > 3), and the
+average GERP score of SNPs in windows of the same size as the ROI (2251 bp), sliding 100bp along the genic-masked autosomes
+for each new window start site. Since functional constraint is expected to differ between genic and intergenic regions, we placed a
+‘‘genic’’ mask on the datasets using the hg19 start and stop positions of annotated genes. We retained introns, as our region of in-
+terest in FOXP2 is itself in an intron. We excluded SNPs that were deﬁned by singletons to remove the potential inﬂuence of
+sequencing error. The results of these analyses, similar to the Tajima’s D tests, provide a means to visualize the expected distribution
+of GERP scores across the genic regions in each individual dataset as compared to the values obtained from the ROI. The high-GERP
+SNP count and average GERP score in each relevant region can be compared to the background distribution and are deemed
+signiﬁcant if they reside in a 5% tail (Figures 2 and S4).
+Balancing Selection Testing
+The Sequential Markov Coalescent (SMC) model is an approximation of the ancestral recombination graph that traces the ancestry of
+samples along the genome. SMC models recombination explicitly by allowing genealogies to change along the length of the
+sequences. ARGweaver (Rasmussen et al., 2014) implements the SMC model to sample a sequence of local genealogies along a
+chromosomal segment from the posterior distribution. To test the TMRCA obtained from the FOXP2 region to the background values,
+we ran ARGweaver on FOXP2 and two comparison 5Mb chromosomal areas in chromosomes 6 and 7 using a set of genomes from
+seven African individuals (NA21302, NA19240, HG03428, HG02799, HG03108, HGDP01029 and HGDP00456). These samples were
+fosmid pool sequenced and phase resolved (n = 14 haplotypes) (Song et al., 2016). Fosmid-phasing obtains phase directly from DNA
+sequences without the need for extensive statistical phasing, which can have high error rates that affect the calculation of the TMRCA
+in coalescent simulations.
+For our analysis, we assumed a recombination rate of 1.125x108, a mutation rate of 1.5x108 bp per generation and effective
+population size of 15,000. We ran ARGweaver for 1000 iterations and thinned every 100 for a total of 100 samples. An ARGweaver
+sample of 2 Mb included 1956 local genealogies on average. To generate Figure S2, we estimated the posterior mean by the average
+TMRCA across the 100 ARGweaver posterior samples and the 95% Bayesian credible intervals (BCI) at every 200 bp. The posterior
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+e6
+
+======================================================================
+PÁGINA 20
+======================================================================
+
+mean TMRCA for these samples across the chr7 5 Mb background region is 46,400 ya with a 95% credible interval of (15,400;
+124,400) and the chr6 posterior mean is 66,000 ya with a 95% credible interval of (27,400; 156,500). The posterior mean TMRCA
+across FOXP2 is 38,200 years ago with a 95% credible interval of (7,900; 97,400).
+Human Brain RNA-seq
+RNA-seq analysis was conducted on the 8 control individuals from the publicly-available GEO dataset PRJNA232669 (Scheckel
+et al., 2016). We processed raw paired FASTQ ﬁles with FASTX-toolkit (http://hannonlab.cshl.edu/fastx_toolkit/) using standard
+trimming and quality ﬁlters (minimum length = 20, minimum quality score = 20, minimum percent bases meeting quality score = 50).
+We mapped reads to the human reference genome build GRCh37 using HISAT2 (Kim et al., 2015) with all parameters left at their
+default as of version 2.1.0. Visualization of low-depth read pile-up in the ROI was made using the Integrated Genomics Viewer
+(Robinson et al., 2011) for a representative example individual in Figures 4A and for all 8 individuals in Figure S5A.
+Open Reading Frame Analysis
+The ExPASy Translate tool was utilized to translate the ROI sequence to possible protein products, checking all three possible
+reading frames (Gasteiger et al., 2003). We included the FOXP2 intron 9 ROI with a small buffer for open reading frame analysis, using
+hg19 coordinates chr7:114288114-114290465.
+DATA AND SOFTWARE AVAILABILITY
+Sanger individual FASTA ﬁles and primer sequences for the FOXP2 ROI can be downloaded from GenBank: MH234124–MH234217.
+FOXP2 ROI Genotype calls from our Sanger sequencing are freely available for download at https://gist.github.com/eatkinson/
+512c0f1a512e72fd184dd0001023a838. Other related scripts can be found on GitHub at https://github.com/eatkinson or acquired
+by emailing the Lead Contact, Elizabeth Atkinson (eatkinso@broadinstitute.org).
+e7
+Cell 174, 1424–1435.e1–e7, September 6, 2018
+
+======================================================================
+PÁGINA 21
+======================================================================
+
+Supplemental Figures
+Figure S1. FOXP2’s Tajima’s D Value Is Not an Outlier When Compared to Constraint-Matched Genes, but the ROI Does Contain More Highly
+Constrained SNPs than Expected, Related to Figures 1 and 2
+(A–F) Gray histograms contain the D values for the 3166 autosomal genes that have exon contents comparable to that of FOXP2 (1%–4% of total canonical gene
+sequence is exons; the FOXP2 canonical transcript is 2.311% exons). Vertical light gray lines are at 2 standard deviations from the mean. Vertical colored lines
+indicate the FOXP2 value in each data subset, color-coded in the same manner as the main text: purple represents the entire pooled dataset, red represents only
+African individuals, and blue represents only OoA individuals. HGDP results lie across (A)–(C), 1000G across (D)–(F).
+(G) FOXP2 is not signiﬁcantly different from the average gene-level GERP score across autosomal genes. The background distribution includes the 16,803
+autosomal genes that contain at least 5 SNPs in the canonical gene boundaries in the HGDP genomes dataset. Vertical gray lines are at 2 standard deviations
+from the mean. The average GERP score for FOXP2 is represented with a black vertical line.
+(H and I) The ROI contains more high-GERP SNPs than expected. The aqua background histograms represent genic ROI-sized windows (2251bp) with a given
+number of SNPs with GERP scores above 3 in the (H) HGDP genomes and (I) 1000G datasets. High GERP counts were calculated for all non-singleton SNPs
+located in windows of the same size as the ROI, sliding every 100 bp across the genic regions of the autosomes. The ROI in FOXP2 is marked with a dashed red
+line. The gray lines indicate 2 standard deviations.
+
+======================================================================
+PÁGINA 22
+======================================================================
+
+Figure S2. The TMRCA for FOXP2 Is Not Signiﬁcantly Different from the Background Distribution, Related to Figure 3
+The TMRCA generated from ARGweaver runs over various chromosomal areas, in years.
+(A and B) The black curve shows the posterior mean of the TMRCA and shaded areas represent the 95% credible intervals of the TMRCA at every 200 bp. The
+horizontal dashed line represents the mean TMRCA of the 1 MB region including FOXP2 (41,400 years). Vertical dotted lines indicate the ROI. (A) TMRCA along
+the 1Mb region of chr7 encompassing FOXP2 for perspective on relative peak height within the gene. (B) TMRCA along the FOXP2 gene region.
+(C) Boxplots of the posterior TMRCA in years across the ROI, FOXP2 broader area, a 5 Mb region of chromosome 7 (excluding FOXP2), and a second 5Mb
+comparison region in chromosome 6.
+
+======================================================================
+PÁGINA 23
+======================================================================
+
+Figure S3. Investigating the Haplotype Structure of FOXP2, Related to Figure 3
+(A) Median-joining haplotype network for the FOXP2 gene in the HGDP genomes dataset. Edge lengths are proportionate to genetic differences; node sizes are
+proportionate to the number of haplotypes. Nodes are colored by the population of the individual. As in the main text, African individuals are represented in shades
+of red (red, pink). Other colors represent OoA populations. The Mozabite people (yellow) are thought to descent primarily from a back-to-Africa migration from the
+Near East (Henn et al., 2012).
+(B) There are recombination peaks in FOXP2. Recombination map of the FOXP2 gene area from the combined HapMap recombination map and African American
+recombination map (Hinch et al., 2011; International HapMap Consortium, 2005).
+
+======================================================================
+PÁGINA 24
+======================================================================
+
+Figure S4. Ampliﬁcation of the Intronic Region Flanking the ROI Can Be Detected by RT-PCR, Related to Figure 4
+(A) Schematic of the ROI and surrounding regions in the FOXP2 locus showing the position of intronic regions ampliﬁed by RT-PCR (Int-1/2) and other primers
+used for ampliﬁcation.
+(B) RT-PCR analysis showing amplicons in ﬂanking intronic regions surrounding the ROI.
+(C) RT-PCR analysis shows product when primer sets were used to amplify regions that are located at the exon/intron junction directly upstream and downstream
+of the ROI.
+
+======================================================================
+PÁGINA 25 (OCR)
+======================================================================
+
+MN Jer seal leas sud de sl Ds pel da sd da dl Da el Das al: Ts sal Ds
+——__ AAA == == |
+>
+f _—_—_—  AAAAAA2———  _ _ _  _ _ __ _  _ ___ _  _ _ _ _  _ _ _ _ _ _  _ _ _ -  _  _ _———
+e — ———————
+AA AA -
+rei; Y
+O
+AAA _—_ ——  _ _ _ ____ __ ——_ _ _ _ __ _ _  _  _ ____  __ _ _ _ __ _ z>E ____ AAA = »: |
+¡ y a E NE id dl Ez A kl ES 2 E TENA L Ñ : AE 2 CER A - 6 r TAE 7 aa: Y; 3
+tu A DE AER e “E Ñ > 3% E E ME ENS E E SA AU FRAME TEE E Ml Halen a
+ECT ANAL OREA TEA o Pe ¿e 41 day e FAY A
+En Y LT O AUcT VDHITYSILKTEINIP ¡Kdlop PIN AWLTOGLESALAFLEARFAR
+FLOCSVIGATAVEYAGILADIRDIS PE FEO ALLOS YC IV EMANAFK YE FVUON
+a ny a FS au pu A SO: 3 APTA E m Sa ii: y e pa 0 o qe: =
+ULNERPA EN ESA NAT TIERRA ES
+Fed AA A Ue Má E ESÚ! EE: MS ¡PEO FIERA de e Áe. 5 Echa e Ll 0 FaLE E: 54
+pra DA TO a e a Mo Mi y POS SAS A O A a e de —
+o op ASNO AL TENIA Sa MFSY 8 H8 Sp F INAREPLNSN py
+E + RETA RAR A E ee de es Pm t Dz TT o NIKliDiS y e par a AAA Pa
+AOS LIS RARA ED FRAKIEIA SO HAL: MES YY IESO TIE VLIMOLA MLS
+cia E MS ay A y qe oi So 1 rose al DES gy
+PEÑA ¡MN E A: yin LY NN E ERNHAE 0 a e
+O! un CWQLWi La 113 ome A A A RR RR BR pogo peer ARIES i a
+E ; e A E EE de uejacal =a A e 58 ES A el A as OS Se .
+FF FERKYKM Mos TO VENHF Cop FA KK es LELLLOTE A.
+MA A e o o MM Ñ Ñ y DN
+BNRKEGWKOSSLFNANLSSFSLALTTLEIMA erre ii
+Bop TOONVVESFGDESAPPOLETKA SHUN Bioy op HFVFKLLSVPRHKEKLDAR dani KE
+Qs YABETFOMPNAL ON TWINS MEL FELMNÁTILNEY ENERO ENDS 108
+MOLESTEN RTEICENYAL Li COR FPTEGLPEVLA LPFLER a Lt A
+O AR E A E E ts e q o A 0 > E, 4 A as este e , o as A
+ep GKS IV Lillo rm lA ASH NV CE VLEE pr MPLEFEFT
+e aimbinc beses ci ¿PY 5 O 6 KE. Eo FYD Lam EA 7 'GWL-VIISSCETELPIOR 7 NI
+A EEE pS acti po ia O LTL A o E O ci ESA .
+remos di EN A La LEPE PE Ll DEA EA ¿ADAM o 2
+pepe, NE REIS NECE > run o as OS pe OS e E o RA Si e y
+| MATÍARÉAEO RARO MRSLEGOKLATNYAKESOS
+SOME LO VLEXKCPVSLOr MWIIRAHYIWOSTSOHPENLSPSYRARIKOYPNOKVLLOSTEN
+PNODRTOLTIVVYBL YO NKOOIDRENRALRPRYIROTEOTFFABLN O taní BLIA LO Vine
+uz A RS e a a [AT er E AZ 2 Je INV 1 ER RN E a o de A A, NIE E CARA MR o A as
+AENOR RES LEECCAT CERTE MEE CENTE E
+LVA MEL A HL TO K les ¡VTA ILLERA COS NIKE
+pa FM SIE POLE AL RIN WKODPELLEY a COLLNGFM6K EFD LLO 1 LLE +. »- : T
+AA La AA AR PR 1:13 5 EI a y pe dl yl % a ln as: Pod k A e
+LE TRIPELALELL cd ds
+mo es o a a pri a 5 rr LS ; A a S o => pa ss
+BRTOLMpNOVSDO. los Y E AE Bus NY O Boo Y KA ET op los FO
+HO GuoO PALYLLEOP sp Fan AY O A
+PMWeoRAISAQanAnEFINDAp EN YET pt EY ¿VLELMOIY is AY FOTLIOL de Altas, ARTE
+pS RE E 4 as O Sa py dd Y gro s yz A ot: Ñ PICO v Ar EE h A ps A IÓ dE. PS pe
+LLHTFO COM RAKECADVAEVO Mp 6 TASCAINDH Mp RAS PUTO VAS
+AA rs as > a e e o 0 II y A AOS a E A e
+3 al rrÉ AL Mins? $ dC PE a E: ¡Y A] pú o ERLH" ae F Y l l
+| MELON TESTI IAA DUNE EL IU ES IES CMEVL ELY
+or RUFO E e A 2 LAR IKVISRENVECT ea ES YA |
+(legend on next page)
+
+
+======================================================================
+PÁGINA 26
+======================================================================
+
+Figure S5. RNA-Seq and Open Reading Frame Analysis of the ROI, Related to Figure 4
+(A) RNA-seq read pileup in the intronic ROI (hg19 chr7:114288164-114290415) within FOXP2 in 8 human individuals’ fresh postmortem prefrontal cortex. The
+depth of coverage is presented as bar plots, color-coded by individual. The individual IDs are shown on the right side of the graphs. All but one individual
+(SRR2422919) show reads mapping to this region. SRR2422919, however, was found to have sub-optimal read counts genome-wide and not limited to this
+region.
+(B) Open reading frames for all three potential reading frames in the 50 to 30 direction (the direction relevant to exon splicing here) are highlighted in pink. Note the
+presence of many stop codons (‘‘Stop’’ in bold text) in all three reading frames.
+
+======================================================================
+PÁGINA 27 (OCR)
+======================================================================
+
+lorca eS Lol L! AL Lol Ll | | [ y E Ue I Ir" | Ñ a NL. | | EU AL LL
+pi TT GUANTES” pana Ba ] apagar yl A o 2 AÚN
+pad dr dl do e E Md o Rd a e A el A A A A A O A a Do A ot e al E a Es E LO Ad A A A E o A eta de O AA A A E
+pita ds ad 9 e e ra ds dl ps de A ÉS PA US pd A A de A ls e a de ad ás sd El ld A A a del do a E A a Pa a dd da
+perece jo gu cf e Du a! 1 ga oo, sh yu Gs a a oí. cl ao nj Ci 0 su mo o ne oí a O o DB e al e A O Gl o a o A br E
+pts pa pai da da DR dd 14 ld e da Rd do A a A A a ld id Dn ll Pd e de la E Ad id e a a dra ps PJ
+E ta ado dadas dados cs dd
+podio lo Jj a 96 Hb 0 Ds le al PO 0 $ 18 Te Js e Gb ls Jul a is o ol ie al Gs al a o lp e is o. e e o al o il li a les a al ie a id o a o
+partio Yo do At dos tad dl e 0 e rl es 00 Al A e 8 PEO, pd EE fl A fo el A Al A e lo E El la de la pl il A da 1 Bo el A la al Bs el 0 td ll e E e E A lo
+SH is oa dada ori as dado des ida re
+A si | [ ALELLA AL EA TT UN
+z pas |
+e a. Y ve Nue IHR o a a DO
+S q 3 A A A = 7 3 E 5
+a Le dE ió ] 2 4 É a. aos ! i ¡ | l Ñ h | | Ñ ] N i | L L i
+ARA. AMERO E
+O A OA
+A A O: | Pa PA a Y , a E A 2 AN
+IS al TITANIC]
+E % > . p 8 Az AS. E TS E A LES O, RA SED E E A € UMATA SL 09 A LES ES IN 4 Y1; 2 EM A 7 IA A AA
+Ecos | AAA MILL dra aan do ON ARANA NAAA |
+ps Re a 4, DA ol dl de A 9 E MA a o Ls dl Be E 97 e A MB ll 20 0 ls el ts A e Dl e dd Il ia o ip rt a Dal e Bl Eo ie o: a o a O a o a e o Bl A Pal A o A E
+7 Areta a a o e ade a ap e le Sp AB A E A A A A a EA A O E ds AY A A A e A AR AS de A dr Be E A Br e
+pt o e a e ia e a A A al Sd a de ta e dl Ad PS ad A a E e a GA A PDA la a A a E A A A pl A
+Ai A E e dl ls MA a $ Qe A A ia dd A dd A in A dl A 1 E e dd SE dd el A PD UR dd
+pia ln 9 1 90 9 dl DY E ds pl da a e DR O ds ¿dl pl O 0 e Rp e Vo ds eh de e ld E dj 1 A o a a rs O il Ml de e
+Pido o o a ap Sd eo bas Bl al E lv 8 e DI A O A A pr A ele Ll A sl dor A Ls al Pl ll A E O gr Y E do E ode as 0 Il 0 IS Er] do ds a Pd 0 De a ed 1 e E ai
+ps dp el is 9 o o o e E A a dl ad A A dd e td o e o br a rl A E ll ba do A A A el Bd a e AA]
+pct as ad pa lr a E e A A ir ds al o Pl A de A OE LA A al O ad E a e A Fa a E ol e al A A A A O ad a o AR
+a 4 o. . Ñ “o £ CO a. oy oa A ,
+yes ! , E l
+esca a
+, Srs, 1
+ebria | á
+o ido !
+Ea a
+Iii pizia E q j l
+e: HL Í |
+o a ds a 7 a p ER>-> , A . Ñ , ? SN :
+: ¿E pl 2 1% e o] " A ” E . ] ' * 3 ' 7 ERA A A E mu É
+E e A E EE E E E NL E E E A ES E E e ls AE EEE A O E CE E E E E JNE k E: E A E E UE E E ] Hb:
+A INIA ULA | | e leida || | Icbelalatada | | o pa A dl | | AI LL LY
+de 2 ññ : “ TT e! e e sol A pea pen aL aba se qee! IA hi ETT
+PI AN A de M pd 'M od dd AE TE 4, a as Mi E Ml ps o RO | IN > L E is E
+El ae e A a e Bd A AR A AA A e a AA A AE a o BG A a dl 5 E dl 4 Dv dl Ae a a e BA A a A BA 6 Pa GO AR E A
+pia e ed o ed AE O bd PS Eo es LE y pS dl E E a de a A E e E O RO A ld ARA A A e dl A As A A
+pe a dd Al és és il la el AN a de A de ls e a e A e dE e ES A el E e al e e A e da sl E e e a A
+pr lo > le depa a fo al Judo DE e o ol dr el a: Df 0 e Ro ls fos 2 rl yd e dr a o 204 E Ms Belen col A ad US Bo le] A Dl e ol rl de Ja a A ds dd har: od do O A pe dl E IA o Elo ve La el oa to e bo E
+SO po pe as 7 EPA Ed A AS $ AA A A A In E 1 AR A A ls de a e ls A A PS A A A A A Ap a de AA A y E a
+dei llo. $ es sd e dl da 1 E rl ls 0 pr e e ls ds e a A A el e oh ss os e is al e e E A A de ss e
+[roto da el ER E pul e da je ole e ds PE Bla E A fe O jes 0 RÁ RL e E AR Rd Al E ja A $ 0 0 le 1 A A RS E la 0) e OR A A de e A es O A
+plis le a A A O a o) E a GD Ce A E E DAD a O dl Dd ai A dd A lA A A RRA E O td JA
+de : " rl 0 A
+ES pl |
+SS pl
+E j ¡Ni 1 MU UM Ms TI TU AAA NM | 1 7 ME is ¡1 IN | AC O  Á PT] O MA MA nj MAN “S e j li / 77
+sl PUN 1111 AAN || ) | DI
+
+
+======================================================================
+PÁGINA 28
+======================================================================
+
+Figure S6. Examination of the FOXP2 Locus at the ROI Reveals Hallmarks of Epigenetic Regulation and Active Transcription/Expression,
+Related to Figure 4
+(A) UCSC tracks showing evidence of DNA and histone methylation, previous identiﬁcation as a potential regulatory element (ORegAnno), and DNase hyper-
+sensitive clusters within the ROI.
+(B) A number of conserved transcription factor binding sites are present within the ROI, including POU3F2/BRN2 binding sites (red).
+(C) Tissue speciﬁc microarray data from the Sestan Lab Human Brain Atlas indicates expression of the ROI in multiple brain regions, with the highest enrichment in
+the thalamus, cerebellum and striatum. The PhyloP conservation score, the peaks of which demarcates the ROI, is presented at the bottom of each panel.

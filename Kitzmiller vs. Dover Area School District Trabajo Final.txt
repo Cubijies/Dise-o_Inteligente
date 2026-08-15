@@ -1,0 +1,249 @@
+
+
+======================================================================
+PÁGINA 1
+======================================================================
+
+Kitzmiller vs. Dover Area School District 
+a) Introducción 
+El caso Kitzmiller v. Dover Area School District (2005) trae consigo uno de los dilemas 
+jurídicos más sobresalientes respecto a la relación que existe entre la ciencia, religión y 
+educación en las escuelas públicas. Debido a que este caso protagonizó el debate respecto a si 
+incluir el  “Diseño Inteligente” en las clases de biología era sinónimo de violación a la 
+cláusula de establecimiento de la primera enmienda de la Constitución de Estados Unidos, 
+que prohíbe estrictamente al Estado promover una religión. 
+Como objetivo principal de este ensayo buscamos establecer un análisis hacia los diversos 
+argumentos que presentaron ambas partes desde el punto lógico; evaluando la validez, 
+solidez, coherencia y racionalidad de cada uno. Determinando así cuál postura presentó 
+estructuras más coherentes y fundamentadas al momento de defender su postura. De igual 
+manera se hará una evaluación respecto a la sentencia final, precisando y evaluando el  
+seguimiento de los principios lógicos, y de igual forma que estos hayan sido puestos en 
+práctica de manera correcta. 
+b) Exposición del caso 
+La teoría del diseño inteligente inició un debate sobre los orígenes de la vida, para muchos 
+científicos es un paradigma, una idea con el poder de definir las bases del pensamiento 
+científico. Esta teoría argumenta que algunos aspectos de la vida llevan la firma de un ser 
+superior e inteligente. 
+En 2005, un distrito escolar en Dover, Pensilvania, decidió que en las clases de biología se 
+debía mencionar el “diseño inteligente" como una alternativa a la teoría de la evolución. 
+Varias familias se quejaron, porque consideraban que eso era una forma de promover ciertas 
+creencias religiosas en una escuela pública. El juicio duró 6 semanas (septiembre a 
+noviembre del 2005), Científicos expertos en biología, filosofía de la ciencia etc, presentaron 
+testimonios para analizar si el diseño inteligente cumple con criterios científicos. También se 
+examinaron las motivaciones del comité escolar, varias declaraciones mostraron que algunos 
+miembros del consejo querían promover visiones religiosas con esta teoría. Como resultado 
+del juicio el tribunal prohibió que el distrito escolar enseñara o promoviera el diseño 
+inteligente en las clases de biología. Después del fallo, la propia junta escolar eliminó esa 
+política. 
+Partes involucradas y sus posturas 
+Demandantes: El grupo de demandantes está integrado por Tammy Kitzmiller, Brayan 
+Christy Rehm, Deborah F. Fenimore y Joel A. Leib, Steven Stough, Beth A. Eveland,
+
+======================================================================
+PÁGINA 2
+======================================================================
+
+Cynthia Sneath, Julie Smith, Aralene (“Barrie”) Callahan y Frederick B. Ellos forman parte 
+de la comunidad de padres ya que sus hijos estudiaban en la institución, fueron representados 
+por la Unión Americana de Libertades Civiles, la organización Estadounidenses Unidos por 
+la Separación del Estado y la Iglesia y el despacho de abogados Pepper Hamilton. 
+Su indignación radica en la implementación de una enseñanza religiosa con enfoque 
+“científico” a los alumnos por parte de los demandados, y su negación a cambiar el plan de 
+estudio,  lo que violaba la primera enmienda de la constitución de los Estados Unidos. 
+Demandados: El Distrito Escolar del Área de Dover (DASD) y su Junta Directiva, quienes 
+actúan colectivamente como los demandados quienes son los encargados de la toma de 
+decisiones y la administración escolar. Su idea se enfoca en que la teoría Darwiniana no es un 
+hecho y no contempla las situaciones extraordinarias o complejas en seres vivos que 
+requieren de un “diseñador inteligente”, se trató de llamar a esto como una enseñanza no 
+creeacionista e intentó dejar en claro que no se trataba de una religión, por lo que la demanda 
+no era válida. 
+ 
+c) Análisis lógico de los argumentos 
+Identificación de premisas y conclusiones 
+Premisa 1: El “Intelligent Design” (ID) no es ciencia. 
+El juez revisó testimonios de científicos, libros y el contenido del ID. Con eso concluyó que 
+ID no cumple con requisitos básicos de la ciencia, como ser comprobable, poder hacerse 
+experimentos o tener artículos revisados por expertos. Es decir, no funciona como teoría 
+científica. 
+Premisa 2: El ID tiene origen religioso. 
+El tribunal explicó que el ID viene del creacionismo, que es una creencia religiosa que dice 
+que la vida fue creada por un ser sobrenatural. Incluso mostró que libros de creacionismo 
+fueron editados para cambiar la palabra “creacionismo” por “intelligent design”. Gracias a 
+esto se dijo que el ID sigue siendo religioso, aunque se le cambie el nombre. 
+Premisa 3: La política escolar obligaba a presentar el ID como si fuera ciencia.
+
+======================================================================
+PÁGINA 3
+======================================================================
+
+El distrito escolar de Dover ordenó que los estudiantes escucharan una declaración diciendo 
+que la evolución tenía problemas y que debían considerar el ID como otra explicación 
+científica. Es decir. la escuela ponía al mismo nivel la ciencia y una idea religiosa. 
+Premisa 4: La Constitución prohíbe que el gobierno promueva la religión. 
+En EE. UU. la Primera Enmienda dice que el Estado debe ser neutral respecto a la religión. 
+Las escuelas públicas forman parte del Estado, por lo que no pueden apoyar ni favorecer 
+ideas religiosas. 
+Conclusión del juez: 
+Dado que el ID es una idea religiosa, y la escuela lo presentó como si fuera ciencia, entonces 
+se concluye que la escuela estaba promoviendo una religión. En otras palabras, la escuela 
+enseñó religión disfrazada de ciencia. Eso es algo que una escuela no debe hacer. Por lo tanto, 
+la política es inconstitucional. 
+2. Representación formal del argumento 
+Razonamiento obtenido con pasos lógicos: 
+P1: ID no cumple con los criterios de la ciencia. 
+P2: ID se basa en una creencia religiosa (creacionismo). 
+P3: La escuela presentó ID como si fuera parte de la ciencia. 
+P4: El gobierno no debe promover religiones. 
+Detección de falacias 
+A continuación se presentan las diversas falacias que pudimos identificar en el juicio por 
+parte de los defensores del caso de Kitzmiller v. Dover Area School District, todo esto 
+debatiendo el Diseño Inteligente.  
+De primera mano, se advierte la falacia de ignorancia, donde los promotores del ID sostenían 
+que, al no existir aún explicaciones completas para ciertos procesos evolutivos, debía 
+aceptarse necesariamente la hipótesis del diseño. El tribunal determinó que la ausencia de 
+explicación no constituye una evidencia positiva.
+
+======================================================================
+PÁGINA 4
+======================================================================
+
+También se identificó una falsa dicotomía, mediante la cual se planteaba que, si la teoría de la 
+evolución presentaba alguna laguna, el ID debía ser aceptado como única alternativa.  
+El tribunal aclaró que un defecto en una teoría no valida automáticamente otra. Se constató 
+también la falacia del hombre de paja, al distorsionar la teoría evolutiva afirmando que 
+sostiene que “la vida surgió por azar”. Esta caracterización ignoraba mecanismos 
+fundamentales como la selección natural y buscaba desacreditar indebidamente a la ciencia 
+evolutiva.También se observó la falacia ad populum, cuando se argumentó que el ID debía 
+considerarse válido por contar con apoyo comunitario, lo cual el tribunal rechazó al señalar 
+que la ciencia no se determina por mayoría. 
+A ello se añadió la falacia ad baculum, manifestada en presiones y amenazas implícitas hacia 
+docentes que rechazaban impartir el ID, intentando imponer una postura religiosa mediante 
+coacción y no mediante razonamientos verificables. Finalmente, se identificó la falsa 
+analogía, al comparar organismos vivos con máquinas para sostener la existencia de un 
+diseñador. El tribunal concluyó que tal comparación es inválida, pues los organismos poseen 
+propiedades que las máquinas no comparten, como la reproducción y la evolución. 
+d) Evaluación crítica 
+Comparación entre argumentos 
+A lo largo del juicio, se dieron varios tipos de argumentos que intentaban no solo validar el 
+uso del “Diseño Inteligente” (ID) como una ciencia, sino también, se intentaba dejar en claro 
+que este no tenía relación con el “creacionismo” y que buscaba que los estudiantes tuvieran 
+otra “alternativa” a la teoría de Darwin. Sin embargo, los demandantes señalan las constantes 
+similitudes que había entre el “creacionismo” y el “Diseño Inteligente” y como este no sigue 
+ningún principio del método científico. De la misma manera, se argumentaba que el uso del 
+ID servía para rellenar huecos que la teoría evolutiva no llegaba a cubrir, no obstante la forma 
+en que este lo hacía era únicamente criticando la teoría evolutiva, no llegando a dar 
+explicaciones más concretas sobre lo que el ID buscaba proponer. 
+En base a todos los argumentos brindados por las dos partes, el tribunal decidió lo siguiente:
+
+======================================================================
+PÁGINA 5
+======================================================================
+
+●​ La política del Distrito Escolar de Dover (“ID Policy”) viola la Cláusula de 
+Establecimiento (First Amendment) porque su propósito y su efecto son religiosos. 
+●​ El Diseño Inteligente no es ciencia válida, según los estándares científicos, porque no 
+es testable, depende de causas sobrenaturales y no ha sido admitido por la comunidad 
+científica como una teoría legítima. 
+●​ La política debe ser retirada: ordena que no se mantenga en las escuelas de Dover. 
+ 
+Juicios de Validez 
+Para entender esto es necesario que tengamos este concepto claro: 
+●​ Un argumento es válido cuando su conclusión se sigue lógicamente de las premisas, 
+aunque las premisas sean falsas. 
+●​ Un argumento es sólido cuando es válido y además sus premisas son verdaderas.​
+ 
+1. Juicios de Validez en el caso 
+A. Argumento de los demandantes 
+Premisas: 
+1.​ El Diseño Inteligente (DI) es una idea religiosa. 
+2.​ La Constitución de Estados Unidos prohíbe que las escuelas públicas promuevan la 
+religión. 
+3.​ La junta escolar de Dover introdujo el Diseño Inteligente en clases de ciencia. 
+Conclusión:​
+Por ende, la política de Dover es inconstitucional. 
+Juicio de validez:​
+Es válido, porque cuenta con una conclusión derivada de premisas lógicas 
+B. Argumento de la defensa (junta escolar de Dover) 
+ 
+Premisas:
+
+======================================================================
+PÁGINA 6
+======================================================================
+
+1.​ El Diseño Inteligente es una teoría científica alternativa. 
+2.​ Enseñar diferentes teorías científicas no viola la Constitución. 
+3.​ La intención de la junta era mejorar la educación científica. 
+Conclusión:​
+Por lo tanto, incluir el Diseño Inteligente es constitucional. 
+Juicio de validez:​
+Válido formalmente, porque la conclusión se deriva de las premisas, siguiendo un orden 
+lógico 
+ 2. Juicios de Solidez en el caso 
+En este punto no solo revisamos que las premisas estuvieran correctas. si no que se demuestra 
+la validez de estas mismas, y si no lo llegan a ser, estas serán anuladas  
+A. Argumento de los demandantes (demandantes) 
+El juez evalúa si las premisas son verdaderas: 
+¿La premisa 1 es verdadera? (Si) 
+ Evidencia presentada mostró que: 
+●​ El DI proviene del creacionismo (ideología religiosa) 
+●​ El libro "Of Pandas and People” cambió “creacionismo” a “diseño inteligente” 
+después de juicios anteriores. 
+●​ No hay experimentos, predicciones ni método científico verificable en DI.​
+El juez determinó: Sí, es una doctrina religiosa. 
+¿Premisa 2 es verdadera? (Si) 
+ ️ La Constitución (Primera Enmienda) prohíbe promover la religión en escuelas públicas. 
+¿La premisa 3 es verdadera? (Si) 
+ ️ Se comprobó que la junta escolar promueve el DI como alternativa a la evolución.
+
+======================================================================
+PÁGINA 7
+======================================================================
+
+Juicio de solidez:​
+Argumento sólido. Es válido y todas las premisas fueron consideradas verdaderas por el 
+tribunal. 
+B. Argumento de la defensa (junta escolar) 
+¿La premisa 1 es verdadera? (No) 
+La corte concluyó que: 
+●​ El DI no cumple con los criterios de ciencia. 
+●​ No se basa en evidencia empírica 
+●​ Invoca causas sobrenaturales. 
+La premisa resultó falsa. 
+¿Premisa 2 es verdadera? (Si, parcialmente) 
+Sí, enseñar teorías científicas alternativas sería constitucional… pero solo si son científicas, y 
+aquí no lo eran. 
+¿La premisa 3 es verdadera? (No) 
+La evidencia demostró que: 
+●​ Varios miembros de la junta tenían motivaciones religiosas explícitas. 
+●​ Declaraciones previas mostraban intención de introducir el creacionismo. 
+Juicio de solidez:​
+Argumento no sólido. Aunque era formalmente válido, sus premisas eran falsas, así que la 
+conclusión no se sostiene. 
+ Conclusión final de los argumentos  
+Grupo 
+¿Válido? ¿Sólido? ¿Por qué? 
+Demandantes 
+ Sí 
+ Sí 
+Premisas comprobadas + lógica consistente
+
+======================================================================
+PÁGINA 8
+======================================================================
+
+Defensa 
+(Dover) 
+ Sí 
+ No 
+Premisas falsas (ID no es ciencia y sí había motivación 
+religiosa) 
+La acción de la escuela promovió la religión. Por lo tanto, la política es inconstitucional. 
+e) Conclusiones 
+ 
+f) Bibliografía  
+Team, L. (2025, 22 julio). The Kitzmiller v. Dover Intelligent Design Court Case - 
+LegalClarity.LegalClarity.https://legalclarity.org/the-kitzmiller-v-dover-intelligent-des
+ign-court-case/ 
+Pedro Cesar Del Campo Neira. (2023, 23 noviembre). Juicio al Diseño Inteligente en Dover, 
+Pensilvania [Vídeo]. YouTube. https://www.youtube.com/watch?v=qXgND1bAYzM
